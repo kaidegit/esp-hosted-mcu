@@ -1,0 +1,9 @@
+menu "Example Configuration"
+
+	config EXAMPLE_ADC_EXPANDER_GPIO
+		int "Slave ADC GPIO"
+		default 1
+		help
+			ADC-capable GPIO on the slave co-processor to sample.
+
+endmenu

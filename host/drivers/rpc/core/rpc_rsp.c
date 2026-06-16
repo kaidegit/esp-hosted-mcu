@@ -889,6 +889,21 @@ int rpc_parse_rsp(Rpc *rpc_msg, ctrl_cmd_t *app_resp)
 		RPC_ERR_IN_RESP(resp_gpio_set_pull_mode);
 		break;
 #endif
+#if H_ADC_EXPANDER_SUPPORT
+	} case RPC_ID__Resp_AdcConfig: {
+		RPC_FAIL_ON_NULL(resp_adc_config);
+		RPC_ERR_IN_RESP(resp_adc_config);
+		break;
+	} case RPC_ID__Resp_AdcRead: {
+		RPC_FAIL_ON_NULL(resp_adc_read);
+		RPC_ERR_IN_RESP(resp_adc_read);
+		app_resp->u.adc_voltage_mv = rpc_msg->resp_adc_read->voltage_mv;
+		break;
+	} case RPC_ID__Resp_AdcDeinit: {
+		RPC_FAIL_ON_NULL(resp_adc_deinit);
+		RPC_ERR_IN_RESP(resp_adc_deinit);
+		break;
+#endif
 #if H_EXT_COEX_SUPPORT
 	} case RPC_ID__Resp_ExtCoex: {
 		RPC_FAIL_ON_NULL(resp_ext_coex);

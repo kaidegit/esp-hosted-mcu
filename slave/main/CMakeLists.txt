@@ -5,6 +5,7 @@ else()
 endif()
 
 set(COMPONENT_SRCS
+	"${common_dir}/protobuf-c/protobuf-c/protobuf-c.c"
 	"${common_dir}/proto/esp_hosted_rpc.pb-c.c"
 	"${common_dir}/utils/esp_hosted_cli.c"
 	"protocomm_pserial.c"
@@ -15,6 +16,7 @@ set(COMPONENT_SRCS
 	"nw_split_router.c"
 	"slave_transport_gpio_pin_guard.c"
 	"slave_gpio_expander.c"
+	"slave_adc_expander.c"
 	"slave_ext_coex.c"
 	"slave_control.c"
 	"slave_util.c"
@@ -54,6 +56,7 @@ set(COMPONENT_ADD_INCLUDEDIRS
 	"${common_dir}/proto"
 	"${common_dir}/rpc"
 	"${common_dir}/transport"
+	"${common_dir}/protobuf-c"
 	"${common_dir}/mempool/include"
 )
 
@@ -103,6 +106,13 @@ register_component()
 # Add directory of protocomm_priv.h to include paths
 idf_component_get_property(protocomm_dir protocomm COMPONENT_DIR)
 target_include_directories(${COMPONENT_LIB} PRIVATE "${protocomm_dir}/src/common")
+
+idf_component_get_property(esp_adc_dir esp_adc COMPONENT_DIR)
+target_include_directories(${COMPONENT_LIB} PRIVATE
+	"${esp_adc_dir}/include"
+	"${esp_adc_dir}/interface"
+	"${esp_adc_dir}/${IDF_TARGET}/include"
+)
 
 # Add linker options to wrap esp_wifi_init function
 target_link_libraries(${COMPONENT_LIB} INTERFACE "-Wl,--wrap=esp_wifi_init")

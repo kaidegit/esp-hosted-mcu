@@ -37,6 +37,7 @@
 #include "slave_bt.h"
 #include "esp_hosted_coprocessor_fw_ver.h"
 #include "slave_gpio_expander.h"
+#include "slave_adc_expander.h"
 #include "slave_ext_coex.h"
 
 #if CONFIG_ESP_HOSTED_OT_RCP_ENABLED
@@ -1500,6 +1501,21 @@ static esp_rpc_req_t req_table[] = {
 		.command_handler = req_gpio_set_pull_mode
 	},
 #endif // H_GPIO_EXPANDER_SUPPORT
+
+#if H_ADC_EXPANDER_SUPPORT
+	{
+		.req_num = RPC_ID__Req_AdcConfig,
+		.command_handler = req_adc_config
+	},
+	{
+		.req_num = RPC_ID__Req_AdcRead,
+		.command_handler = req_adc_read
+	},
+	{
+		.req_num = RPC_ID__Req_AdcDeinit,
+		.command_handler = req_adc_deinit
+	},
+#endif // H_ADC_EXPANDER_SUPPORT
 
 #if H_EXT_COEX_SUPPORT
 	{

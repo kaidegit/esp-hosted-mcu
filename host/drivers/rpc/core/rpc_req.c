@@ -960,6 +960,27 @@ int compose_rpc_req(Rpc *req, ctrl_cmd_t *app_req, int32_t *failure_status)
 		req_payload->pull = app_req->u.gpio_set_pull_mode.pull_mode;
 		break;
 #endif
+#if H_ADC_EXPANDER_SUPPORT
+	} case RPC_ID__Req_AdcConfig: {
+		RPC_ALLOC_ASSIGN(RpcReqAdcConfig, req_adc_config,
+				rpc__req__adc_config__init);
+		RPC_ALLOC_ELEMENT(RpcAdcConfig, req_payload->config, rpc__adc_config__init);
+
+		req_payload->config->gpio_num = app_req->u.adc_config.gpio_num;
+		req_payload->config->atten = app_req->u.adc_config.atten;
+		req_payload->config->bitwidth = app_req->u.adc_config.bitwidth;
+		break;
+	} case RPC_ID__Req_AdcRead: {
+		RPC_ALLOC_ASSIGN(RpcReqAdcRead, req_adc_read,
+				rpc__req__adc_read__init);
+		req_payload->gpio_num = app_req->u.adc_gpio_num;
+		break;
+	} case RPC_ID__Req_AdcDeinit: {
+		RPC_ALLOC_ASSIGN(RpcReqAdcDeinit, req_adc_deinit,
+				rpc__req__adc_deinit__init);
+		req_payload->gpio_num = app_req->u.adc_gpio_num;
+		break;
+#endif
 #if H_EXT_COEX_SUPPORT
 	} case RPC_ID__Req_ExtCoex: {
 		RPC_ALLOC_ASSIGN(RpcReqExtCoex, req_ext_coex,

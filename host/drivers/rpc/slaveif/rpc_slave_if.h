@@ -408,6 +408,14 @@ typedef struct {
 } rpc_gpio_set_pull_mode_t;
 #endif
 
+#if H_ADC_EXPANDER_SUPPORT
+typedef struct {
+	uint32_t gpio_num;
+	uint32_t atten;
+	uint32_t bitwidth;
+} rpc_adc_config_t;
+#endif
+
 #if H_EXT_COEX_SUPPORT
 typedef struct {
 	uint32_t cmd;
@@ -621,6 +629,13 @@ typedef struct Ctrl_cmd_t {
 		rpc_gpio_set_direction_t    gpio_set_direction;
 
 		rpc_gpio_set_pull_mode_t    gpio_set_pull_mode;
+#endif
+#if H_ADC_EXPANDER_SUPPORT
+		rpc_adc_config_t            adc_config;
+
+		uint32_t                    adc_gpio_num;
+
+		int                         adc_voltage_mv;
 #endif
 #if H_EXT_COEX_SUPPORT
 		rpc_ext_coex_t              ext_coex;
@@ -906,6 +921,11 @@ ctrl_cmd_t * rpc_slaveif_gpio_get_level(ctrl_cmd_t *req);
 ctrl_cmd_t * rpc_slaveif_gpio_set_direction(ctrl_cmd_t *req);
 ctrl_cmd_t * rpc_slaveif_gpio_input_enable(ctrl_cmd_t *req);
 ctrl_cmd_t * rpc_slaveif_gpio_set_pull_mode(ctrl_cmd_t *req);
+#endif
+#if H_ADC_EXPANDER_SUPPORT
+ctrl_cmd_t * rpc_slaveif_adc_config(ctrl_cmd_t *req);
+ctrl_cmd_t * rpc_slaveif_adc_read(ctrl_cmd_t *req);
+ctrl_cmd_t * rpc_slaveif_adc_deinit(ctrl_cmd_t *req);
 #endif
 #if H_EXT_COEX_SUPPORT
 ctrl_cmd_t * rpc_slaveif_ext_coex(ctrl_cmd_t *req);

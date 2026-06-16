@@ -10537,6 +10537,321 @@ void   rpc__resp__ext_coex__free_unpacked
   assert(message->base.descriptor == &rpc__resp__ext_coex__descriptor);
   protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
 }
+void   rpc__adc_config__init
+                     (RpcAdcConfig         *message)
+{
+  static const RpcAdcConfig init_value = RPC__ADC_CONFIG__INIT;
+  *message = init_value;
+}
+size_t rpc__adc_config__get_packed_size
+                     (const RpcAdcConfig *message)
+{
+  assert(message->base.descriptor == &rpc__adc_config__descriptor);
+  return protobuf_c_message_get_packed_size ((const ProtobufCMessage*)(message));
+}
+size_t rpc__adc_config__pack
+                     (const RpcAdcConfig *message,
+                      uint8_t       *out)
+{
+  assert(message->base.descriptor == &rpc__adc_config__descriptor);
+  return protobuf_c_message_pack ((const ProtobufCMessage*)message, out);
+}
+size_t rpc__adc_config__pack_to_buffer
+                     (const RpcAdcConfig *message,
+                      ProtobufCBuffer *buffer)
+{
+  assert(message->base.descriptor == &rpc__adc_config__descriptor);
+  return protobuf_c_message_pack_to_buffer ((const ProtobufCMessage*)message, buffer);
+}
+RpcAdcConfig *
+       rpc__adc_config__unpack
+                     (ProtobufCAllocator  *allocator,
+                      size_t               len,
+                      const uint8_t       *data)
+{
+  return (RpcAdcConfig *)
+     protobuf_c_message_unpack (&rpc__adc_config__descriptor,
+                                allocator, len, data);
+}
+void   rpc__adc_config__free_unpacked
+                     (RpcAdcConfig *message,
+                      ProtobufCAllocator *allocator)
+{
+  if(!message)
+    return;
+  assert(message->base.descriptor == &rpc__adc_config__descriptor);
+  protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
+}
+void   rpc__req__adc_config__init
+                     (RpcReqAdcConfig         *message)
+{
+  static const RpcReqAdcConfig init_value = RPC__REQ__ADC_CONFIG__INIT;
+  *message = init_value;
+}
+size_t rpc__req__adc_config__get_packed_size
+                     (const RpcReqAdcConfig *message)
+{
+  assert(message->base.descriptor == &rpc__req__adc_config__descriptor);
+  return protobuf_c_message_get_packed_size ((const ProtobufCMessage*)(message));
+}
+size_t rpc__req__adc_config__pack
+                     (const RpcReqAdcConfig *message,
+                      uint8_t       *out)
+{
+  assert(message->base.descriptor == &rpc__req__adc_config__descriptor);
+  return protobuf_c_message_pack ((const ProtobufCMessage*)message, out);
+}
+size_t rpc__req__adc_config__pack_to_buffer
+                     (const RpcReqAdcConfig *message,
+                      ProtobufCBuffer *buffer)
+{
+  assert(message->base.descriptor == &rpc__req__adc_config__descriptor);
+  return protobuf_c_message_pack_to_buffer ((const ProtobufCMessage*)message, buffer);
+}
+RpcReqAdcConfig *
+       rpc__req__adc_config__unpack
+                     (ProtobufCAllocator  *allocator,
+                      size_t               len,
+                      const uint8_t       *data)
+{
+  return (RpcReqAdcConfig *)
+     protobuf_c_message_unpack (&rpc__req__adc_config__descriptor,
+                                allocator, len, data);
+}
+void   rpc__req__adc_config__free_unpacked
+                     (RpcReqAdcConfig *message,
+                      ProtobufCAllocator *allocator)
+{
+  if(!message)
+    return;
+  assert(message->base.descriptor == &rpc__req__adc_config__descriptor);
+  protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
+}
+void   rpc__resp__adc_config__init
+                     (RpcRespAdcConfig         *message)
+{
+  static const RpcRespAdcConfig init_value = RPC__RESP__ADC_CONFIG__INIT;
+  *message = init_value;
+}
+size_t rpc__resp__adc_config__get_packed_size
+                     (const RpcRespAdcConfig *message)
+{
+  assert(message->base.descriptor == &rpc__resp__adc_config__descriptor);
+  return protobuf_c_message_get_packed_size ((const ProtobufCMessage*)(message));
+}
+size_t rpc__resp__adc_config__pack
+                     (const RpcRespAdcConfig *message,
+                      uint8_t       *out)
+{
+  assert(message->base.descriptor == &rpc__resp__adc_config__descriptor);
+  return protobuf_c_message_pack ((const ProtobufCMessage*)message, out);
+}
+size_t rpc__resp__adc_config__pack_to_buffer
+                     (const RpcRespAdcConfig *message,
+                      ProtobufCBuffer *buffer)
+{
+  assert(message->base.descriptor == &rpc__resp__adc_config__descriptor);
+  return protobuf_c_message_pack_to_buffer ((const ProtobufCMessage*)message, buffer);
+}
+RpcRespAdcConfig *
+       rpc__resp__adc_config__unpack
+                     (ProtobufCAllocator  *allocator,
+                      size_t               len,
+                      const uint8_t       *data)
+{
+  return (RpcRespAdcConfig *)
+     protobuf_c_message_unpack (&rpc__resp__adc_config__descriptor,
+                                allocator, len, data);
+}
+void   rpc__resp__adc_config__free_unpacked
+                     (RpcRespAdcConfig *message,
+                      ProtobufCAllocator *allocator)
+{
+  if(!message)
+    return;
+  assert(message->base.descriptor == &rpc__resp__adc_config__descriptor);
+  protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
+}
+void   rpc__req__adc_read__init
+                     (RpcReqAdcRead         *message)
+{
+  static const RpcReqAdcRead init_value = RPC__REQ__ADC_READ__INIT;
+  *message = init_value;
+}
+size_t rpc__req__adc_read__get_packed_size
+                     (const RpcReqAdcRead *message)
+{
+  assert(message->base.descriptor == &rpc__req__adc_read__descriptor);
+  return protobuf_c_message_get_packed_size ((const ProtobufCMessage*)(message));
+}
+size_t rpc__req__adc_read__pack
+                     (const RpcReqAdcRead *message,
+                      uint8_t       *out)
+{
+  assert(message->base.descriptor == &rpc__req__adc_read__descriptor);
+  return protobuf_c_message_pack ((const ProtobufCMessage*)message, out);
+}
+size_t rpc__req__adc_read__pack_to_buffer
+                     (const RpcReqAdcRead *message,
+                      ProtobufCBuffer *buffer)
+{
+  assert(message->base.descriptor == &rpc__req__adc_read__descriptor);
+  return protobuf_c_message_pack_to_buffer ((const ProtobufCMessage*)message, buffer);
+}
+RpcReqAdcRead *
+       rpc__req__adc_read__unpack
+                     (ProtobufCAllocator  *allocator,
+                      size_t               len,
+                      const uint8_t       *data)
+{
+  return (RpcReqAdcRead *)
+     protobuf_c_message_unpack (&rpc__req__adc_read__descriptor,
+                                allocator, len, data);
+}
+void   rpc__req__adc_read__free_unpacked
+                     (RpcReqAdcRead *message,
+                      ProtobufCAllocator *allocator)
+{
+  if(!message)
+    return;
+  assert(message->base.descriptor == &rpc__req__adc_read__descriptor);
+  protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
+}
+void   rpc__resp__adc_read__init
+                     (RpcRespAdcRead         *message)
+{
+  static const RpcRespAdcRead init_value = RPC__RESP__ADC_READ__INIT;
+  *message = init_value;
+}
+size_t rpc__resp__adc_read__get_packed_size
+                     (const RpcRespAdcRead *message)
+{
+  assert(message->base.descriptor == &rpc__resp__adc_read__descriptor);
+  return protobuf_c_message_get_packed_size ((const ProtobufCMessage*)(message));
+}
+size_t rpc__resp__adc_read__pack
+                     (const RpcRespAdcRead *message,
+                      uint8_t       *out)
+{
+  assert(message->base.descriptor == &rpc__resp__adc_read__descriptor);
+  return protobuf_c_message_pack ((const ProtobufCMessage*)message, out);
+}
+size_t rpc__resp__adc_read__pack_to_buffer
+                     (const RpcRespAdcRead *message,
+                      ProtobufCBuffer *buffer)
+{
+  assert(message->base.descriptor == &rpc__resp__adc_read__descriptor);
+  return protobuf_c_message_pack_to_buffer ((const ProtobufCMessage*)message, buffer);
+}
+RpcRespAdcRead *
+       rpc__resp__adc_read__unpack
+                     (ProtobufCAllocator  *allocator,
+                      size_t               len,
+                      const uint8_t       *data)
+{
+  return (RpcRespAdcRead *)
+     protobuf_c_message_unpack (&rpc__resp__adc_read__descriptor,
+                                allocator, len, data);
+}
+void   rpc__resp__adc_read__free_unpacked
+                     (RpcRespAdcRead *message,
+                      ProtobufCAllocator *allocator)
+{
+  if(!message)
+    return;
+  assert(message->base.descriptor == &rpc__resp__adc_read__descriptor);
+  protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
+}
+void   rpc__req__adc_deinit__init
+                     (RpcReqAdcDeinit         *message)
+{
+  static const RpcReqAdcDeinit init_value = RPC__REQ__ADC_DEINIT__INIT;
+  *message = init_value;
+}
+size_t rpc__req__adc_deinit__get_packed_size
+                     (const RpcReqAdcDeinit *message)
+{
+  assert(message->base.descriptor == &rpc__req__adc_deinit__descriptor);
+  return protobuf_c_message_get_packed_size ((const ProtobufCMessage*)(message));
+}
+size_t rpc__req__adc_deinit__pack
+                     (const RpcReqAdcDeinit *message,
+                      uint8_t       *out)
+{
+  assert(message->base.descriptor == &rpc__req__adc_deinit__descriptor);
+  return protobuf_c_message_pack ((const ProtobufCMessage*)message, out);
+}
+size_t rpc__req__adc_deinit__pack_to_buffer
+                     (const RpcReqAdcDeinit *message,
+                      ProtobufCBuffer *buffer)
+{
+  assert(message->base.descriptor == &rpc__req__adc_deinit__descriptor);
+  return protobuf_c_message_pack_to_buffer ((const ProtobufCMessage*)message, buffer);
+}
+RpcReqAdcDeinit *
+       rpc__req__adc_deinit__unpack
+                     (ProtobufCAllocator  *allocator,
+                      size_t               len,
+                      const uint8_t       *data)
+{
+  return (RpcReqAdcDeinit *)
+     protobuf_c_message_unpack (&rpc__req__adc_deinit__descriptor,
+                                allocator, len, data);
+}
+void   rpc__req__adc_deinit__free_unpacked
+                     (RpcReqAdcDeinit *message,
+                      ProtobufCAllocator *allocator)
+{
+  if(!message)
+    return;
+  assert(message->base.descriptor == &rpc__req__adc_deinit__descriptor);
+  protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
+}
+void   rpc__resp__adc_deinit__init
+                     (RpcRespAdcDeinit         *message)
+{
+  static const RpcRespAdcDeinit init_value = RPC__RESP__ADC_DEINIT__INIT;
+  *message = init_value;
+}
+size_t rpc__resp__adc_deinit__get_packed_size
+                     (const RpcRespAdcDeinit *message)
+{
+  assert(message->base.descriptor == &rpc__resp__adc_deinit__descriptor);
+  return protobuf_c_message_get_packed_size ((const ProtobufCMessage*)(message));
+}
+size_t rpc__resp__adc_deinit__pack
+                     (const RpcRespAdcDeinit *message,
+                      uint8_t       *out)
+{
+  assert(message->base.descriptor == &rpc__resp__adc_deinit__descriptor);
+  return protobuf_c_message_pack ((const ProtobufCMessage*)message, out);
+}
+size_t rpc__resp__adc_deinit__pack_to_buffer
+                     (const RpcRespAdcDeinit *message,
+                      ProtobufCBuffer *buffer)
+{
+  assert(message->base.descriptor == &rpc__resp__adc_deinit__descriptor);
+  return protobuf_c_message_pack_to_buffer ((const ProtobufCMessage*)message, buffer);
+}
+RpcRespAdcDeinit *
+       rpc__resp__adc_deinit__unpack
+                     (ProtobufCAllocator  *allocator,
+                      size_t               len,
+                      const uint8_t       *data)
+{
+  return (RpcRespAdcDeinit *)
+     protobuf_c_message_unpack (&rpc__resp__adc_deinit__descriptor,
+                                allocator, len, data);
+}
+void   rpc__resp__adc_deinit__free_unpacked
+                     (RpcRespAdcDeinit *message,
+                      ProtobufCAllocator *allocator)
+{
+  if(!message)
+    return;
+  assert(message->base.descriptor == &rpc__resp__adc_deinit__descriptor);
+  protobuf_c_message_free_unpacked ((ProtobufCMessage*)message, allocator);
+}
 void   rpc__event__dhcp_dns_status__init
                      (RpcEventDhcpDnsStatus         *message)
 {
@@ -15117,7 +15432,7 @@ static const ProtobufCFieldDescriptor wifi_config__field_descriptors[2] =
     offsetof(WifiConfig, ap),
     &wifi_ap_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -15129,7 +15444,7 @@ static const ProtobufCFieldDescriptor wifi_config__field_descriptors[2] =
     offsetof(WifiConfig, sta),
     &wifi_sta_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
 };
@@ -25822,6 +26137,311 @@ const ProtobufCMessageDescriptor rpc__resp__ext_coex__descriptor =
   (ProtobufCMessageInit) rpc__resp__ext_coex__init,
   NULL,NULL,NULL    /* reserved[123] */
 };
+static const ProtobufCFieldDescriptor rpc__adc_config__field_descriptors[3] =
+{
+  {
+    "gpio_num",
+    1,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_UINT32,
+    0,   /* quantifier_offset */
+    offsetof(RpcAdcConfig, gpio_num),
+    NULL,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+  {
+    "atten",
+    2,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_ENUM,
+    0,   /* quantifier_offset */
+    offsetof(RpcAdcConfig, atten),
+    &rpc__adc_atten__descriptor,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+  {
+    "bitwidth",
+    3,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_UINT32,
+    0,   /* quantifier_offset */
+    offsetof(RpcAdcConfig, bitwidth),
+    NULL,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+};
+static const unsigned rpc__adc_config__field_indices_by_name[] = {
+  1,   /* field[1] = atten */
+  2,   /* field[2] = bitwidth */
+  0,   /* field[0] = gpio_num */
+};
+static const ProtobufCIntRange rpc__adc_config__number_ranges[1 + 1] =
+{
+  { 1, 0 },
+  { 0, 3 }
+};
+const ProtobufCMessageDescriptor rpc__adc_config__descriptor =
+{
+  PROTOBUF_C__MESSAGE_DESCRIPTOR_MAGIC,
+  "Rpc_AdcConfig",
+  "RpcAdcConfig",
+  "RpcAdcConfig",
+  "",
+  sizeof(RpcAdcConfig),
+  3,
+  rpc__adc_config__field_descriptors,
+  rpc__adc_config__field_indices_by_name,
+  1,  rpc__adc_config__number_ranges,
+  (ProtobufCMessageInit) rpc__adc_config__init,
+  NULL,NULL,NULL    /* reserved[123] */
+};
+static const ProtobufCFieldDescriptor rpc__req__adc_config__field_descriptors[1] =
+{
+  {
+    "config",
+    1,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_MESSAGE,
+    0,   /* quantifier_offset */
+    offsetof(RpcReqAdcConfig, config),
+    &rpc__adc_config__descriptor,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+};
+static const unsigned rpc__req__adc_config__field_indices_by_name[] = {
+  0,   /* field[0] = config */
+};
+static const ProtobufCIntRange rpc__req__adc_config__number_ranges[1 + 1] =
+{
+  { 1, 0 },
+  { 0, 1 }
+};
+const ProtobufCMessageDescriptor rpc__req__adc_config__descriptor =
+{
+  PROTOBUF_C__MESSAGE_DESCRIPTOR_MAGIC,
+  "Rpc_Req_AdcConfig",
+  "RpcReqAdcConfig",
+  "RpcReqAdcConfig",
+  "",
+  sizeof(RpcReqAdcConfig),
+  1,
+  rpc__req__adc_config__field_descriptors,
+  rpc__req__adc_config__field_indices_by_name,
+  1,  rpc__req__adc_config__number_ranges,
+  (ProtobufCMessageInit) rpc__req__adc_config__init,
+  NULL,NULL,NULL    /* reserved[123] */
+};
+static const ProtobufCFieldDescriptor rpc__resp__adc_config__field_descriptors[1] =
+{
+  {
+    "resp",
+    1,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_INT32,
+    0,   /* quantifier_offset */
+    offsetof(RpcRespAdcConfig, resp),
+    NULL,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+};
+static const unsigned rpc__resp__adc_config__field_indices_by_name[] = {
+  0,   /* field[0] = resp */
+};
+static const ProtobufCIntRange rpc__resp__adc_config__number_ranges[1 + 1] =
+{
+  { 1, 0 },
+  { 0, 1 }
+};
+const ProtobufCMessageDescriptor rpc__resp__adc_config__descriptor =
+{
+  PROTOBUF_C__MESSAGE_DESCRIPTOR_MAGIC,
+  "Rpc_Resp_AdcConfig",
+  "RpcRespAdcConfig",
+  "RpcRespAdcConfig",
+  "",
+  sizeof(RpcRespAdcConfig),
+  1,
+  rpc__resp__adc_config__field_descriptors,
+  rpc__resp__adc_config__field_indices_by_name,
+  1,  rpc__resp__adc_config__number_ranges,
+  (ProtobufCMessageInit) rpc__resp__adc_config__init,
+  NULL,NULL,NULL    /* reserved[123] */
+};
+static const ProtobufCFieldDescriptor rpc__req__adc_read__field_descriptors[1] =
+{
+  {
+    "gpio_num",
+    1,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_UINT32,
+    0,   /* quantifier_offset */
+    offsetof(RpcReqAdcRead, gpio_num),
+    NULL,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+};
+static const unsigned rpc__req__adc_read__field_indices_by_name[] = {
+  0,   /* field[0] = gpio_num */
+};
+static const ProtobufCIntRange rpc__req__adc_read__number_ranges[1 + 1] =
+{
+  { 1, 0 },
+  { 0, 1 }
+};
+const ProtobufCMessageDescriptor rpc__req__adc_read__descriptor =
+{
+  PROTOBUF_C__MESSAGE_DESCRIPTOR_MAGIC,
+  "Rpc_Req_AdcRead",
+  "RpcReqAdcRead",
+  "RpcReqAdcRead",
+  "",
+  sizeof(RpcReqAdcRead),
+  1,
+  rpc__req__adc_read__field_descriptors,
+  rpc__req__adc_read__field_indices_by_name,
+  1,  rpc__req__adc_read__number_ranges,
+  (ProtobufCMessageInit) rpc__req__adc_read__init,
+  NULL,NULL,NULL    /* reserved[123] */
+};
+static const ProtobufCFieldDescriptor rpc__resp__adc_read__field_descriptors[2] =
+{
+  {
+    "resp",
+    1,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_INT32,
+    0,   /* quantifier_offset */
+    offsetof(RpcRespAdcRead, resp),
+    NULL,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+  {
+    "voltage_mv",
+    2,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_INT32,
+    0,   /* quantifier_offset */
+    offsetof(RpcRespAdcRead, voltage_mv),
+    NULL,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+};
+static const unsigned rpc__resp__adc_read__field_indices_by_name[] = {
+  0,   /* field[0] = resp */
+  1,   /* field[1] = voltage_mv */
+};
+static const ProtobufCIntRange rpc__resp__adc_read__number_ranges[1 + 1] =
+{
+  { 1, 0 },
+  { 0, 2 }
+};
+const ProtobufCMessageDescriptor rpc__resp__adc_read__descriptor =
+{
+  PROTOBUF_C__MESSAGE_DESCRIPTOR_MAGIC,
+  "Rpc_Resp_AdcRead",
+  "RpcRespAdcRead",
+  "RpcRespAdcRead",
+  "",
+  sizeof(RpcRespAdcRead),
+  2,
+  rpc__resp__adc_read__field_descriptors,
+  rpc__resp__adc_read__field_indices_by_name,
+  1,  rpc__resp__adc_read__number_ranges,
+  (ProtobufCMessageInit) rpc__resp__adc_read__init,
+  NULL,NULL,NULL    /* reserved[123] */
+};
+static const ProtobufCFieldDescriptor rpc__req__adc_deinit__field_descriptors[1] =
+{
+  {
+    "gpio_num",
+    1,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_UINT32,
+    0,   /* quantifier_offset */
+    offsetof(RpcReqAdcDeinit, gpio_num),
+    NULL,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+};
+static const unsigned rpc__req__adc_deinit__field_indices_by_name[] = {
+  0,   /* field[0] = gpio_num */
+};
+static const ProtobufCIntRange rpc__req__adc_deinit__number_ranges[1 + 1] =
+{
+  { 1, 0 },
+  { 0, 1 }
+};
+const ProtobufCMessageDescriptor rpc__req__adc_deinit__descriptor =
+{
+  PROTOBUF_C__MESSAGE_DESCRIPTOR_MAGIC,
+  "Rpc_Req_AdcDeinit",
+  "RpcReqAdcDeinit",
+  "RpcReqAdcDeinit",
+  "",
+  sizeof(RpcReqAdcDeinit),
+  1,
+  rpc__req__adc_deinit__field_descriptors,
+  rpc__req__adc_deinit__field_indices_by_name,
+  1,  rpc__req__adc_deinit__number_ranges,
+  (ProtobufCMessageInit) rpc__req__adc_deinit__init,
+  NULL,NULL,NULL    /* reserved[123] */
+};
+static const ProtobufCFieldDescriptor rpc__resp__adc_deinit__field_descriptors[1] =
+{
+  {
+    "resp",
+    1,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_INT32,
+    0,   /* quantifier_offset */
+    offsetof(RpcRespAdcDeinit, resp),
+    NULL,
+    NULL,
+    0,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+};
+static const unsigned rpc__resp__adc_deinit__field_indices_by_name[] = {
+  0,   /* field[0] = resp */
+};
+static const ProtobufCIntRange rpc__resp__adc_deinit__number_ranges[1 + 1] =
+{
+  { 1, 0 },
+  { 0, 1 }
+};
+const ProtobufCMessageDescriptor rpc__resp__adc_deinit__descriptor =
+{
+  PROTOBUF_C__MESSAGE_DESCRIPTOR_MAGIC,
+  "Rpc_Resp_AdcDeinit",
+  "RpcRespAdcDeinit",
+  "RpcRespAdcDeinit",
+  "",
+  sizeof(RpcRespAdcDeinit),
+  1,
+  rpc__resp__adc_deinit__field_descriptors,
+  rpc__resp__adc_deinit__field_indices_by_name,
+  1,  rpc__resp__adc_deinit__number_ranges,
+  (ProtobufCMessageInit) rpc__resp__adc_deinit__init,
+  NULL,NULL,NULL    /* reserved[123] */
+};
 static const ProtobufCFieldDescriptor rpc__event__dhcp_dns_status__field_descriptors[10] =
 {
   {
@@ -26178,7 +26798,7 @@ static const ProtobufCFieldDescriptor rpc__event__sta_itwt_suspend__field_descri
     offsetof(RpcEventStaItwtSuspend, actual_suspend_time_ms),
     NULL,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_PACKED,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_PACKED,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
 };
@@ -28647,7 +29267,7 @@ const ProtobufCMessageDescriptor rpc__event__mem_monitor__descriptor =
   (ProtobufCMessageInit) rpc__event__mem_monitor__init,
   NULL,NULL,NULL    /* reserved[123] */
 };
-static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
+static const ProtobufCFieldDescriptor rpc__field_descriptors[252] =
 {
   {
     "msg_type",
@@ -28694,7 +29314,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_get_mac_address),
     &rpc__req__get_mac_address__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28706,7 +29326,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_set_mac_address),
     &rpc__req__set_mac_address__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28718,7 +29338,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_get_wifi_mode),
     &rpc__req__get_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28730,7 +29350,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_set_wifi_mode),
     &rpc__req__set_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28742,7 +29362,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_supp_dpp_init),
     &rpc__req__supp_dpp_init__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28754,7 +29374,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_supp_dpp_deinit),
     &rpc__req__supp_dpp_deinit__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28766,7 +29386,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_supp_dpp_bootstrap_gen),
     &rpc__req__supp_dpp_bootstrap_gen__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28778,7 +29398,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_supp_dpp_start_listen),
     &rpc__req__supp_dpp_start_listen__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28790,7 +29410,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_supp_dpp_stop_listen),
     &rpc__req__supp_dpp_stop_listen__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28802,7 +29422,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_ota_activate),
     &rpc__req__otaactivate__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28814,7 +29434,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_app_get_desc),
     &rpc__req__app_get_desc__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28826,7 +29446,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_mem_monitor),
     &rpc__req__mem_monitor__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28838,7 +29458,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_scan_params),
     &rpc__req__wifi_scan_params__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28850,7 +29470,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_ps),
     &rpc__req__set_ps__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28862,7 +29482,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_ps),
     &rpc__req__get_ps__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28874,7 +29494,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_ota_begin),
     &rpc__req__otabegin__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28886,7 +29506,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_ota_write),
     &rpc__req__otawrite__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28898,7 +29518,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_ota_end),
     &rpc__req__otaend__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28910,7 +29530,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_set_wifi_max_tx_power),
     &rpc__req__wifi_set_max_tx_power__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28922,7 +29542,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_get_wifi_max_tx_power),
     &rpc__req__wifi_get_max_tx_power__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28934,7 +29554,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_config_heartbeat),
     &rpc__req__config_heartbeat__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28946,7 +29566,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_init),
     &rpc__req__wifi_init__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28958,7 +29578,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_deinit),
     &rpc__req__wifi_deinit__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28970,7 +29590,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_start),
     &rpc__req__wifi_start__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28982,7 +29602,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_stop),
     &rpc__req__wifi_stop__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -28994,7 +29614,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_connect),
     &rpc__req__wifi_connect__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29006,7 +29626,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_disconnect),
     &rpc__req__wifi_disconnect__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29018,7 +29638,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_config),
     &rpc__req__wifi_set_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29030,7 +29650,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_config),
     &rpc__req__wifi_get_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29042,7 +29662,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_scan_start),
     &rpc__req__wifi_scan_start__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29054,7 +29674,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_scan_stop),
     &rpc__req__wifi_scan_stop__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29066,7 +29686,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_scan_get_ap_num),
     &rpc__req__wifi_scan_get_ap_num__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29078,7 +29698,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_scan_get_ap_records),
     &rpc__req__wifi_scan_get_ap_records__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29090,7 +29710,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_clear_ap_list),
     &rpc__req__wifi_clear_ap_list__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29102,7 +29722,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_restore),
     &rpc__req__wifi_restore__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29114,7 +29734,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_clear_fast_connect),
     &rpc__req__wifi_clear_fast_connect__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29126,7 +29746,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_deauth_sta),
     &rpc__req__wifi_deauth_sta__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29138,7 +29758,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_get_ap_info),
     &rpc__req__wifi_sta_get_ap_info__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29150,7 +29770,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_protocol),
     &rpc__req__wifi_set_protocol__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29162,7 +29782,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_protocol),
     &rpc__req__wifi_get_protocol__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29174,7 +29794,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_bandwidth),
     &rpc__req__wifi_set_bandwidth__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29186,7 +29806,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_bandwidth),
     &rpc__req__wifi_get_bandwidth__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29198,7 +29818,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_channel),
     &rpc__req__wifi_set_channel__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29210,7 +29830,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_channel),
     &rpc__req__wifi_get_channel__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29222,7 +29842,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_country),
     &rpc__req__wifi_set_country__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29234,7 +29854,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_country),
     &rpc__req__wifi_get_country__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29246,7 +29866,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_ap_get_sta_list),
     &rpc__req__wifi_ap_get_sta_list__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29258,7 +29878,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_ap_get_sta_aid),
     &rpc__req__wifi_ap_get_sta_aid__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29270,7 +29890,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_storage),
     &rpc__req__wifi_set_storage__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29282,7 +29902,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_inactive_time),
     &rpc__req__wifi_set_inactive_time__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29294,7 +29914,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_inactive_time),
     &rpc__req__wifi_get_inactive_time__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29306,7 +29926,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_country_code),
     &rpc__req__wifi_set_country_code__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29318,7 +29938,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_country_code),
     &rpc__req__wifi_get_country_code__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29330,7 +29950,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_get_aid),
     &rpc__req__wifi_sta_get_aid__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29342,7 +29962,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_get_negotiated_phymode),
     &rpc__req__wifi_sta_get_negotiated_phymode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29354,7 +29974,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_get_rssi),
     &rpc__req__wifi_sta_get_rssi__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29366,7 +29986,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_protocols),
     &rpc__req__wifi_set_protocols__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29378,7 +29998,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_protocols),
     &rpc__req__wifi_get_protocols__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29390,7 +30010,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_bandwidths),
     &rpc__req__wifi_set_bandwidths__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29402,7 +30022,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_bandwidths),
     &rpc__req__wifi_get_bandwidths__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29414,7 +30034,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_band),
     &rpc__req__wifi_set_band__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29426,7 +30046,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_band),
     &rpc__req__wifi_get_band__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29438,7 +30058,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_bandmode),
     &rpc__req__wifi_set_band_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29450,7 +30070,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_get_bandmode),
     &rpc__req__wifi_get_band_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29462,7 +30082,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_get_coprocessor_fwversion),
     &rpc__req__get_coprocessor_fw_version__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29474,7 +30094,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_scan_get_ap_record),
     &rpc__req__wifi_scan_get_ap_record__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29486,7 +30106,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_set_dhcp_dns),
     &rpc__req__set_dhcp_dns_status__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29498,7 +30118,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_get_dhcp_dns),
     &rpc__req__get_dhcp_dns_status__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29510,7 +30130,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_twt_config),
     &rpc__req__wifi_sta_twt_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29522,7 +30142,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_itwt_setup),
     &rpc__req__wifi_sta_itwt_setup__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29534,7 +30154,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_itwt_teardown),
     &rpc__req__wifi_sta_itwt_teardown__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29546,7 +30166,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_itwt_suspend),
     &rpc__req__wifi_sta_itwt_suspend__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29558,7 +30178,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_itwt_get_flow_id_status),
     &rpc__req__wifi_sta_itwt_get_flow_id_status__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29570,7 +30190,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_itwt_send_probe_req),
     &rpc__req__wifi_sta_itwt_send_probe_req__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29582,7 +30202,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_itwt_set_target_wake_time_offset),
     &rpc__req__wifi_sta_itwt_set_target_wake_time_offset__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29594,7 +30214,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_enterprise_enable),
     &rpc__req__wifi_sta_enterprise_enable__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29606,7 +30226,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_sta_enterprise_disable),
     &rpc__req__wifi_sta_enterprise_disable__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29618,7 +30238,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_identity),
     &rpc__req__eap_set_identity__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29630,7 +30250,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_clear_identity),
     &rpc__req__eap_clear_identity__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29642,7 +30262,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_username),
     &rpc__req__eap_set_username__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29654,7 +30274,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_clear_username),
     &rpc__req__eap_clear_username__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29666,7 +30286,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_password),
     &rpc__req__eap_set_password__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29678,7 +30298,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_clear_password),
     &rpc__req__eap_clear_password__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29690,7 +30310,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_new_password),
     &rpc__req__eap_set_new_password__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29702,7 +30322,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_clear_new_password),
     &rpc__req__eap_clear_new_password__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29714,7 +30334,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_ca_cert),
     &rpc__req__eap_set_ca_cert__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29726,7 +30346,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_clear_ca_cert),
     &rpc__req__eap_clear_ca_cert__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29738,7 +30358,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_certificate_and_key),
     &rpc__req__eap_set_certificate_and_key__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29750,7 +30370,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_clear_certificate_and_key),
     &rpc__req__eap_clear_certificate_and_key__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29762,7 +30382,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_get_disable_time_check),
     &rpc__req__eap_get_disable_time_check__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29774,7 +30394,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_ttls_phase2_method),
     &rpc__req__eap_set_ttls_phase2_method__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29786,7 +30406,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_suiteb_certification),
     &rpc__req__eap_set_suiteb192bit_certification__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29798,7 +30418,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_pac_file),
     &rpc__req__eap_set_pac_file__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29810,7 +30430,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_fast_params),
     &rpc__req__eap_set_fast_params__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29822,7 +30442,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_use_default_cert_bundle),
     &rpc__req__eap_use_default_cert_bundle__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29834,7 +30454,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_wifi_set_okc_support),
     &rpc__req__wifi_set_okc_support__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29846,7 +30466,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_domain_name),
     &rpc__req__eap_set_domain_name__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29858,7 +30478,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_disable_time_check),
     &rpc__req__eap_set_disable_time_check__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29870,7 +30490,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_eap_set_eap_methods),
     &rpc__req__eap_set_eap_methods__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29882,7 +30502,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_iface_mac_addr_set_get),
     &rpc__req__iface_mac_addr_set_get__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29894,7 +30514,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_iface_mac_addr_len_get),
     &rpc__req__iface_mac_addr_len_get__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29906,7 +30526,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_feature_control),
     &rpc__req__feature_control__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29918,7 +30538,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_custom_rpc),
     &rpc__req__custom_rpc__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29930,7 +30550,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_gpio_config),
     &rpc__req__gpio_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29942,7 +30562,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_gpio_reset_pin),
     &rpc__req__gpio_reset_pin__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29954,7 +30574,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_gpio_set_level),
     &rpc__req__gpio_set_level__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29966,7 +30586,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_gpio_get_level),
     &rpc__req__gpio_get_level__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29978,7 +30598,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_gpio_set_direction),
     &rpc__req__gpio_set_direction__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -29990,7 +30610,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_gpio_input_enable),
     &rpc__req__gpio_input_enable__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30002,7 +30622,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_gpio_set_pull_mode),
     &rpc__req__gpio_set_pull_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30014,7 +30634,43 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, req_ext_coex),
     &rpc__req__ext_coex__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+  {
+    "req_adc_config",
+    397,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_MESSAGE,
+    offsetof(Rpc, payload_case),
+    offsetof(Rpc, req_adc_config),
+    &rpc__req__adc_config__descriptor,
+    NULL,
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+  {
+    "req_adc_read",
+    398,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_MESSAGE,
+    offsetof(Rpc, payload_case),
+    offsetof(Rpc, req_adc_read),
+    &rpc__req__adc_read__descriptor,
+    NULL,
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+  {
+    "req_adc_deinit",
+    399,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_MESSAGE,
+    offsetof(Rpc, payload_case),
+    offsetof(Rpc, req_adc_deinit),
+    &rpc__req__adc_deinit__descriptor,
+    NULL,
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30026,7 +30682,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_get_mac_address),
     &rpc__resp__get_mac_address__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30038,7 +30694,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_set_mac_address),
     &rpc__resp__set_mac_address__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30050,7 +30706,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_get_wifi_mode),
     &rpc__resp__get_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30062,7 +30718,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_set_wifi_mode),
     &rpc__resp__set_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30074,7 +30730,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_supp_dpp_init),
     &rpc__resp__supp_dpp_init__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30086,7 +30742,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_supp_dpp_deinit),
     &rpc__resp__supp_dpp_deinit__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30098,7 +30754,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_supp_dpp_bootstrap_gen),
     &rpc__resp__supp_dpp_bootstrap_gen__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30110,7 +30766,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_supp_dpp_start_listen),
     &rpc__resp__supp_dpp_start_listen__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30122,7 +30778,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_supp_dpp_stop_listen),
     &rpc__resp__supp_dpp_stop_listen__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30134,7 +30790,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_ota_activate),
     &rpc__resp__otaactivate__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30146,7 +30802,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_app_get_desc),
     &rpc__resp__app_get_desc__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30158,7 +30814,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_mem_monitor),
     &rpc__resp__mem_monitor__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30170,7 +30826,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_scan_params),
     &rpc__resp__wifi_scan_params__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30182,7 +30838,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_ps),
     &rpc__resp__set_ps__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30194,7 +30850,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_ps),
     &rpc__resp__get_ps__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30206,7 +30862,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_ota_begin),
     &rpc__resp__otabegin__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30218,7 +30874,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_ota_write),
     &rpc__resp__otawrite__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30230,7 +30886,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_ota_end),
     &rpc__resp__otaend__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30242,7 +30898,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_set_wifi_max_tx_power),
     &rpc__resp__wifi_set_max_tx_power__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30254,7 +30910,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_get_wifi_max_tx_power),
     &rpc__resp__wifi_get_max_tx_power__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30266,7 +30922,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_config_heartbeat),
     &rpc__resp__config_heartbeat__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30278,7 +30934,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_init),
     &rpc__resp__wifi_init__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30290,7 +30946,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_deinit),
     &rpc__resp__wifi_deinit__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30302,7 +30958,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_start),
     &rpc__resp__wifi_start__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30314,7 +30970,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_stop),
     &rpc__resp__wifi_stop__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30326,7 +30982,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_connect),
     &rpc__resp__wifi_connect__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30338,7 +30994,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_disconnect),
     &rpc__resp__wifi_disconnect__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30350,7 +31006,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_config),
     &rpc__resp__wifi_set_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30362,7 +31018,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_config),
     &rpc__resp__wifi_get_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30374,7 +31030,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_scan_start),
     &rpc__resp__wifi_scan_start__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30386,7 +31042,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_scan_stop),
     &rpc__resp__wifi_scan_stop__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30398,7 +31054,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_scan_get_ap_num),
     &rpc__resp__wifi_scan_get_ap_num__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30410,7 +31066,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_scan_get_ap_records),
     &rpc__resp__wifi_scan_get_ap_records__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30422,7 +31078,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_clear_ap_list),
     &rpc__resp__wifi_clear_ap_list__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30434,7 +31090,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_restore),
     &rpc__resp__wifi_restore__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30446,7 +31102,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_clear_fast_connect),
     &rpc__resp__wifi_clear_fast_connect__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30458,7 +31114,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_deauth_sta),
     &rpc__resp__wifi_deauth_sta__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30470,7 +31126,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_get_ap_info),
     &rpc__resp__wifi_sta_get_ap_info__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30482,7 +31138,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_protocol),
     &rpc__resp__wifi_set_protocol__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30494,7 +31150,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_protocol),
     &rpc__resp__wifi_get_protocol__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30506,7 +31162,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_bandwidth),
     &rpc__resp__wifi_set_bandwidth__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30518,7 +31174,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_bandwidth),
     &rpc__resp__wifi_get_bandwidth__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30530,7 +31186,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_channel),
     &rpc__resp__wifi_set_channel__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30542,7 +31198,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_channel),
     &rpc__resp__wifi_get_channel__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30554,7 +31210,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_country),
     &rpc__resp__wifi_set_country__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30566,7 +31222,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_country),
     &rpc__resp__wifi_get_country__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30578,7 +31234,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_ap_get_sta_list),
     &rpc__resp__wifi_ap_get_sta_list__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30590,7 +31246,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_ap_get_sta_aid),
     &rpc__resp__wifi_ap_get_sta_aid__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30602,7 +31258,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_storage),
     &rpc__resp__wifi_set_storage__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30614,7 +31270,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_inactive_time),
     &rpc__resp__wifi_set_inactive_time__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30626,7 +31282,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_inactive_time),
     &rpc__resp__wifi_get_inactive_time__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30638,7 +31294,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_country_code),
     &rpc__resp__wifi_set_country_code__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30650,7 +31306,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_country_code),
     &rpc__resp__wifi_get_country_code__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30662,7 +31318,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_get_aid),
     &rpc__resp__wifi_sta_get_aid__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30674,7 +31330,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_get_negotiated_phymode),
     &rpc__resp__wifi_sta_get_negotiated_phymode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30686,7 +31342,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_get_rssi),
     &rpc__resp__wifi_sta_get_rssi__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30698,7 +31354,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_protocols),
     &rpc__resp__wifi_set_protocols__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30710,7 +31366,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_protocols),
     &rpc__resp__wifi_get_protocols__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30722,7 +31378,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_bandwidths),
     &rpc__resp__wifi_set_bandwidths__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30734,7 +31390,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_bandwidths),
     &rpc__resp__wifi_get_bandwidths__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30746,7 +31402,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_band),
     &rpc__resp__wifi_set_band__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30758,7 +31414,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_band),
     &rpc__resp__wifi_get_band__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30770,7 +31426,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_bandmode),
     &rpc__resp__wifi_set_band_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30782,7 +31438,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_get_bandmode),
     &rpc__resp__wifi_get_band_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30794,7 +31450,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_get_coprocessor_fwversion),
     &rpc__resp__get_coprocessor_fw_version__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30806,7 +31462,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_scan_get_ap_record),
     &rpc__resp__wifi_scan_get_ap_record__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30818,7 +31474,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_set_dhcp_dns),
     &rpc__resp__set_dhcp_dns_status__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30830,7 +31486,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_get_dhcp_dns),
     &rpc__resp__get_dhcp_dns_status__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30842,7 +31498,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_twt_config),
     &rpc__resp__wifi_sta_twt_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30854,7 +31510,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_itwt_setup),
     &rpc__resp__wifi_sta_itwt_setup__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30866,7 +31522,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_itwt_teardown),
     &rpc__resp__wifi_sta_itwt_teardown__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30878,7 +31534,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_itwt_suspend),
     &rpc__resp__wifi_sta_itwt_suspend__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30890,7 +31546,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_itwt_get_flow_id_status),
     &rpc__resp__wifi_sta_itwt_get_flow_id_status__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30902,7 +31558,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_itwt_send_probe_req),
     &rpc__resp__wifi_sta_itwt_send_probe_req__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30914,7 +31570,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_itwt_set_target_wake_time_offset),
     &rpc__resp__wifi_sta_itwt_set_target_wake_time_offset__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30926,7 +31582,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_enterprise_enable),
     &rpc__resp__wifi_sta_enterprise_enable__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30938,7 +31594,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_sta_enterprise_disable),
     &rpc__resp__wifi_sta_enterprise_disable__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30950,7 +31606,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_identity),
     &rpc__resp__eap_set_identity__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30962,7 +31618,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_clear_identity),
     &rpc__resp__eap_clear_identity__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30974,7 +31630,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_username),
     &rpc__resp__eap_set_username__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30986,7 +31642,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_clear_username),
     &rpc__resp__eap_clear_username__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -30998,7 +31654,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_password),
     &rpc__resp__eap_set_password__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31010,7 +31666,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_clear_password),
     &rpc__resp__eap_clear_password__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31022,7 +31678,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_new_password),
     &rpc__resp__eap_set_new_password__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31034,7 +31690,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_clear_new_password),
     &rpc__resp__eap_clear_new_password__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31046,7 +31702,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_ca_cert),
     &rpc__resp__eap_set_ca_cert__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31058,7 +31714,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_clear_ca_cert),
     &rpc__resp__eap_clear_ca_cert__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31070,7 +31726,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_certificate_and_key),
     &rpc__resp__eap_set_certificate_and_key__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31082,7 +31738,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_clear_certificate_and_key),
     &rpc__resp__eap_clear_certificate_and_key__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31094,7 +31750,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_get_disable_time_check),
     &rpc__resp__eap_get_disable_time_check__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31106,7 +31762,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_ttls_phase2_method),
     &rpc__resp__eap_set_ttls_phase2_method__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31118,7 +31774,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_suiteb_certification),
     &rpc__resp__eap_set_suiteb192bit_certification__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31130,7 +31786,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_pac_file),
     &rpc__resp__eap_set_pac_file__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31142,7 +31798,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_fast_params),
     &rpc__resp__eap_set_fast_params__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31154,7 +31810,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_use_default_cert_bundle),
     &rpc__resp__eap_use_default_cert_bundle__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31166,7 +31822,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_wifi_set_okc_support),
     &rpc__resp__wifi_set_okc_support__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31178,7 +31834,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_domain_name),
     &rpc__resp__eap_set_domain_name__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31190,7 +31846,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_disable_time_check),
     &rpc__resp__eap_set_disable_time_check__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31202,7 +31858,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_eap_set_eap_methods),
     &rpc__resp__eap_set_eap_methods__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31214,7 +31870,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_iface_mac_addr_set_get),
     &rpc__resp__iface_mac_addr_set_get__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31226,7 +31882,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_iface_mac_addr_len_get),
     &rpc__resp__iface_mac_addr_len_get__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31238,7 +31894,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_feature_control),
     &rpc__resp__feature_control__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31250,7 +31906,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_custom_rpc),
     &rpc__resp__custom_rpc__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31262,7 +31918,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_gpio_config),
     &rpc__resp__gpio_config__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31274,7 +31930,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_gpio_reset),
     &rpc__resp__gpio_reset_pin__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31286,7 +31942,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_gpio_set_level),
     &rpc__resp__gpio_set_level__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31298,7 +31954,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_gpio_get_level),
     &rpc__resp__gpio_get_level__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31310,7 +31966,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_gpio_set_direction),
     &rpc__resp__gpio_set_direction__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31322,7 +31978,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_gpio_input_enable),
     &rpc__resp__gpio_input_enable__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31334,7 +31990,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_gpio_set_pull_mode),
     &rpc__resp__gpio_set_pull_mode__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31346,7 +32002,43 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, resp_ext_coex),
     &rpc__resp__ext_coex__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+  {
+    "resp_adc_config",
+    653,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_MESSAGE,
+    offsetof(Rpc, payload_case),
+    offsetof(Rpc, resp_adc_config),
+    &rpc__resp__adc_config__descriptor,
+    NULL,
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+  {
+    "resp_adc_read",
+    654,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_MESSAGE,
+    offsetof(Rpc, payload_case),
+    offsetof(Rpc, resp_adc_read),
+    &rpc__resp__adc_read__descriptor,
+    NULL,
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    0,NULL,NULL    /* reserved1,reserved2, etc */
+  },
+  {
+    "resp_adc_deinit",
+    655,
+    PROTOBUF_C_LABEL_NONE,
+    PROTOBUF_C_TYPE_MESSAGE,
+    offsetof(Rpc, payload_case),
+    offsetof(Rpc, resp_adc_deinit),
+    &rpc__resp__adc_deinit__descriptor,
+    NULL,
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31358,7 +32050,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_esp_init),
     &rpc__event__espinit__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31370,7 +32062,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_heartbeat),
     &rpc__event__heartbeat__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31382,7 +32074,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_ap_sta_connected),
     &rpc__event__ap__sta_connected__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31394,7 +32086,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_ap_sta_disconnected),
     &rpc__event__ap__sta_disconnected__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31406,7 +32098,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_wifi_event_no_args),
     &rpc__event__wifi_event_no_args__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31418,7 +32110,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_sta_scan_done),
     &rpc__event__sta_scan_done__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31430,7 +32122,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_sta_connected),
     &rpc__event__sta_connected__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31442,7 +32134,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_sta_disconnected),
     &rpc__event__sta_disconnected__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31454,7 +32146,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_dhcp_dns),
     &rpc__event__dhcp_dns_status__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31466,7 +32158,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_sta_itwt_setup),
     &rpc__event__sta_itwt_setup__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31478,7 +32170,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_sta_itwt_teardown),
     &rpc__event__sta_itwt_teardown__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31490,7 +32182,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_sta_itwt_suspend),
     &rpc__event__sta_itwt_suspend__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31502,7 +32194,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_sta_itwt_probe),
     &rpc__event__sta_itwt_probe__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31514,7 +32206,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_supp_dpp_uri_ready),
     &rpc__event__supp_dpp_uri_ready__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31526,7 +32218,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_supp_dpp_cfg_recvd),
     &rpc__event__supp_dpp_cfg_recvd__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31538,7 +32230,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_supp_dpp_fail),
     &rpc__event__supp_dpp_fail__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31550,7 +32242,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_wifi_dpp_uri_ready),
     &rpc__event__wifi_dpp_uri_ready__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31562,7 +32254,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_wifi_dpp_cfg_recvd),
     &rpc__event__wifi_dpp_cfg_recvd__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31574,7 +32266,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_wifi_dpp_fail),
     &rpc__event__wifi_dpp_fail__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31586,7 +32278,7 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_custom_rpc),
     &rpc__event__custom_rpc__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
   {
@@ -31598,34 +32290,37 @@ static const ProtobufCFieldDescriptor rpc__field_descriptors[246] =
     offsetof(Rpc, event_mem_monitor),
     &rpc__event__mem_monitor__descriptor,
     NULL,
-    0 | PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
+    PROTOBUF_C_FIELD_FLAG_ONEOF,             /* flags */
     0,NULL,NULL    /* reserved1,reserved2, etc */
   },
 };
 static const unsigned rpc__field_indices_by_name[] = {
-  227,   /* field[227] = event_ap_sta_connected */
-  228,   /* field[228] = event_ap_sta_disconnected */
-  244,   /* field[244] = event_custom_rpc */
-  233,   /* field[233] = event_dhcp_dns */
-  225,   /* field[225] = event_esp_init */
-  226,   /* field[226] = event_heartbeat */
-  245,   /* field[245] = event_mem_monitor */
-  231,   /* field[231] = event_sta_connected */
-  232,   /* field[232] = event_sta_disconnected */
-  237,   /* field[237] = event_sta_itwt_probe */
-  234,   /* field[234] = event_sta_itwt_setup */
-  236,   /* field[236] = event_sta_itwt_suspend */
-  235,   /* field[235] = event_sta_itwt_teardown */
-  230,   /* field[230] = event_sta_scan_done */
-  239,   /* field[239] = event_supp_dpp_cfg_recvd */
-  240,   /* field[240] = event_supp_dpp_fail */
-  238,   /* field[238] = event_supp_dpp_uri_ready */
-  242,   /* field[242] = event_wifi_dpp_cfg_recvd */
-  243,   /* field[243] = event_wifi_dpp_fail */
-  241,   /* field[241] = event_wifi_dpp_uri_ready */
-  229,   /* field[229] = event_wifi_event_no_args */
+  233,   /* field[233] = event_ap_sta_connected */
+  234,   /* field[234] = event_ap_sta_disconnected */
+  250,   /* field[250] = event_custom_rpc */
+  239,   /* field[239] = event_dhcp_dns */
+  231,   /* field[231] = event_esp_init */
+  232,   /* field[232] = event_heartbeat */
+  251,   /* field[251] = event_mem_monitor */
+  237,   /* field[237] = event_sta_connected */
+  238,   /* field[238] = event_sta_disconnected */
+  243,   /* field[243] = event_sta_itwt_probe */
+  240,   /* field[240] = event_sta_itwt_setup */
+  242,   /* field[242] = event_sta_itwt_suspend */
+  241,   /* field[241] = event_sta_itwt_teardown */
+  236,   /* field[236] = event_sta_scan_done */
+  245,   /* field[245] = event_supp_dpp_cfg_recvd */
+  246,   /* field[246] = event_supp_dpp_fail */
+  244,   /* field[244] = event_supp_dpp_uri_ready */
+  248,   /* field[248] = event_wifi_dpp_cfg_recvd */
+  249,   /* field[249] = event_wifi_dpp_fail */
+  247,   /* field[247] = event_wifi_dpp_uri_ready */
+  235,   /* field[235] = event_wifi_event_no_args */
   1,   /* field[1] = msg_id */
   0,   /* field[0] = msg_type */
+  114,   /* field[114] = req_adc_config */
+  116,   /* field[116] = req_adc_deinit */
+  115,   /* field[115] = req_adc_read */
   13,   /* field[13] = req_app_get_desc */
   23,   /* field[23] = req_config_heartbeat */
   105,   /* field[105] = req_custom_rpc */
@@ -31737,117 +32432,120 @@ static const unsigned rpc__field_indices_by_name[] = {
   71,   /* field[71] = req_wifi_sta_twt_config */
   26,   /* field[26] = req_wifi_start */
   27,   /* field[27] = req_wifi_stop */
-  124,   /* field[124] = resp_app_get_desc */
-  134,   /* field[134] = resp_config_heartbeat */
-  216,   /* field[216] = resp_custom_rpc */
-  200,   /* field[200] = resp_eap_clear_ca_cert */
-  202,   /* field[202] = resp_eap_clear_certificate_and_key */
-  192,   /* field[192] = resp_eap_clear_identity */
-  198,   /* field[198] = resp_eap_clear_new_password */
-  196,   /* field[196] = resp_eap_clear_password */
-  194,   /* field[194] = resp_eap_clear_username */
-  203,   /* field[203] = resp_eap_get_disable_time_check */
-  199,   /* field[199] = resp_eap_set_ca_cert */
-  201,   /* field[201] = resp_eap_set_certificate_and_key */
-  211,   /* field[211] = resp_eap_set_disable_time_check */
-  210,   /* field[210] = resp_eap_set_domain_name */
-  212,   /* field[212] = resp_eap_set_eap_methods */
-  207,   /* field[207] = resp_eap_set_fast_params */
-  191,   /* field[191] = resp_eap_set_identity */
-  197,   /* field[197] = resp_eap_set_new_password */
-  206,   /* field[206] = resp_eap_set_pac_file */
-  195,   /* field[195] = resp_eap_set_password */
-  205,   /* field[205] = resp_eap_set_suiteb_certification */
-  204,   /* field[204] = resp_eap_set_ttls_phase2_method */
-  193,   /* field[193] = resp_eap_set_username */
-  208,   /* field[208] = resp_eap_use_default_cert_bundle */
-  224,   /* field[224] = resp_ext_coex */
-  215,   /* field[215] = resp_feature_control */
-  178,   /* field[178] = resp_get_coprocessor_fwversion */
-  181,   /* field[181] = resp_get_dhcp_dns */
-  114,   /* field[114] = resp_get_mac_address */
-  133,   /* field[133] = resp_get_wifi_max_tx_power */
-  116,   /* field[116] = resp_get_wifi_mode */
-  217,   /* field[217] = resp_gpio_config */
-  220,   /* field[220] = resp_gpio_get_level */
-  222,   /* field[222] = resp_gpio_input_enable */
-  218,   /* field[218] = resp_gpio_reset */
-  221,   /* field[221] = resp_gpio_set_direction */
-  219,   /* field[219] = resp_gpio_set_level */
-  223,   /* field[223] = resp_gpio_set_pull_mode */
-  214,   /* field[214] = resp_iface_mac_addr_len_get */
-  213,   /* field[213] = resp_iface_mac_addr_set_get */
-  125,   /* field[125] = resp_mem_monitor */
-  123,   /* field[123] = resp_ota_activate */
-  129,   /* field[129] = resp_ota_begin */
-  131,   /* field[131] = resp_ota_end */
-  130,   /* field[130] = resp_ota_write */
-  180,   /* field[180] = resp_set_dhcp_dns */
-  115,   /* field[115] = resp_set_mac_address */
-  132,   /* field[132] = resp_set_wifi_max_tx_power */
-  117,   /* field[117] = resp_set_wifi_mode */
-  120,   /* field[120] = resp_supp_dpp_bootstrap_gen */
-  119,   /* field[119] = resp_supp_dpp_deinit */
-  118,   /* field[118] = resp_supp_dpp_init */
-  121,   /* field[121] = resp_supp_dpp_start_listen */
-  122,   /* field[122] = resp_supp_dpp_stop_listen */
-  161,   /* field[161] = resp_wifi_ap_get_sta_aid */
-  160,   /* field[160] = resp_wifi_ap_get_sta_list */
-  147,   /* field[147] = resp_wifi_clear_ap_list */
-  149,   /* field[149] = resp_wifi_clear_fast_connect */
-  139,   /* field[139] = resp_wifi_connect */
-  150,   /* field[150] = resp_wifi_deauth_sta */
-  136,   /* field[136] = resp_wifi_deinit */
-  140,   /* field[140] = resp_wifi_disconnect */
-  175,   /* field[175] = resp_wifi_get_band */
-  177,   /* field[177] = resp_wifi_get_bandmode */
-  155,   /* field[155] = resp_wifi_get_bandwidth */
-  173,   /* field[173] = resp_wifi_get_bandwidths */
-  157,   /* field[157] = resp_wifi_get_channel */
-  142,   /* field[142] = resp_wifi_get_config */
-  159,   /* field[159] = resp_wifi_get_country */
-  166,   /* field[166] = resp_wifi_get_country_code */
-  164,   /* field[164] = resp_wifi_get_inactive_time */
-  153,   /* field[153] = resp_wifi_get_protocol */
-  171,   /* field[171] = resp_wifi_get_protocols */
-  128,   /* field[128] = resp_wifi_get_ps */
-  135,   /* field[135] = resp_wifi_init */
-  148,   /* field[148] = resp_wifi_restore */
-  145,   /* field[145] = resp_wifi_scan_get_ap_num */
-  179,   /* field[179] = resp_wifi_scan_get_ap_record */
-  146,   /* field[146] = resp_wifi_scan_get_ap_records */
-  126,   /* field[126] = resp_wifi_scan_params */
-  143,   /* field[143] = resp_wifi_scan_start */
-  144,   /* field[144] = resp_wifi_scan_stop */
-  174,   /* field[174] = resp_wifi_set_band */
-  176,   /* field[176] = resp_wifi_set_bandmode */
-  154,   /* field[154] = resp_wifi_set_bandwidth */
-  172,   /* field[172] = resp_wifi_set_bandwidths */
-  156,   /* field[156] = resp_wifi_set_channel */
-  141,   /* field[141] = resp_wifi_set_config */
-  158,   /* field[158] = resp_wifi_set_country */
-  165,   /* field[165] = resp_wifi_set_country_code */
-  163,   /* field[163] = resp_wifi_set_inactive_time */
-  209,   /* field[209] = resp_wifi_set_okc_support */
-  152,   /* field[152] = resp_wifi_set_protocol */
-  170,   /* field[170] = resp_wifi_set_protocols */
-  127,   /* field[127] = resp_wifi_set_ps */
-  162,   /* field[162] = resp_wifi_set_storage */
-  190,   /* field[190] = resp_wifi_sta_enterprise_disable */
-  189,   /* field[189] = resp_wifi_sta_enterprise_enable */
-  167,   /* field[167] = resp_wifi_sta_get_aid */
-  151,   /* field[151] = resp_wifi_sta_get_ap_info */
-  168,   /* field[168] = resp_wifi_sta_get_negotiated_phymode */
-  169,   /* field[169] = resp_wifi_sta_get_rssi */
-  186,   /* field[186] = resp_wifi_sta_itwt_get_flow_id_status */
-  187,   /* field[187] = resp_wifi_sta_itwt_send_probe_req */
-  188,   /* field[188] = resp_wifi_sta_itwt_set_target_wake_time_offset */
-  183,   /* field[183] = resp_wifi_sta_itwt_setup */
-  185,   /* field[185] = resp_wifi_sta_itwt_suspend */
-  184,   /* field[184] = resp_wifi_sta_itwt_teardown */
-  182,   /* field[182] = resp_wifi_sta_twt_config */
-  137,   /* field[137] = resp_wifi_start */
-  138,   /* field[138] = resp_wifi_stop */
+  228,   /* field[228] = resp_adc_config */
+  230,   /* field[230] = resp_adc_deinit */
+  229,   /* field[229] = resp_adc_read */
+  127,   /* field[127] = resp_app_get_desc */
+  137,   /* field[137] = resp_config_heartbeat */
+  219,   /* field[219] = resp_custom_rpc */
+  203,   /* field[203] = resp_eap_clear_ca_cert */
+  205,   /* field[205] = resp_eap_clear_certificate_and_key */
+  195,   /* field[195] = resp_eap_clear_identity */
+  201,   /* field[201] = resp_eap_clear_new_password */
+  199,   /* field[199] = resp_eap_clear_password */
+  197,   /* field[197] = resp_eap_clear_username */
+  206,   /* field[206] = resp_eap_get_disable_time_check */
+  202,   /* field[202] = resp_eap_set_ca_cert */
+  204,   /* field[204] = resp_eap_set_certificate_and_key */
+  214,   /* field[214] = resp_eap_set_disable_time_check */
+  213,   /* field[213] = resp_eap_set_domain_name */
+  215,   /* field[215] = resp_eap_set_eap_methods */
+  210,   /* field[210] = resp_eap_set_fast_params */
+  194,   /* field[194] = resp_eap_set_identity */
+  200,   /* field[200] = resp_eap_set_new_password */
+  209,   /* field[209] = resp_eap_set_pac_file */
+  198,   /* field[198] = resp_eap_set_password */
+  208,   /* field[208] = resp_eap_set_suiteb_certification */
+  207,   /* field[207] = resp_eap_set_ttls_phase2_method */
+  196,   /* field[196] = resp_eap_set_username */
+  211,   /* field[211] = resp_eap_use_default_cert_bundle */
+  227,   /* field[227] = resp_ext_coex */
+  218,   /* field[218] = resp_feature_control */
+  181,   /* field[181] = resp_get_coprocessor_fwversion */
+  184,   /* field[184] = resp_get_dhcp_dns */
+  117,   /* field[117] = resp_get_mac_address */
+  136,   /* field[136] = resp_get_wifi_max_tx_power */
+  119,   /* field[119] = resp_get_wifi_mode */
+  220,   /* field[220] = resp_gpio_config */
+  223,   /* field[223] = resp_gpio_get_level */
+  225,   /* field[225] = resp_gpio_input_enable */
+  221,   /* field[221] = resp_gpio_reset */
+  224,   /* field[224] = resp_gpio_set_direction */
+  222,   /* field[222] = resp_gpio_set_level */
+  226,   /* field[226] = resp_gpio_set_pull_mode */
+  217,   /* field[217] = resp_iface_mac_addr_len_get */
+  216,   /* field[216] = resp_iface_mac_addr_set_get */
+  128,   /* field[128] = resp_mem_monitor */
+  126,   /* field[126] = resp_ota_activate */
+  132,   /* field[132] = resp_ota_begin */
+  134,   /* field[134] = resp_ota_end */
+  133,   /* field[133] = resp_ota_write */
+  183,   /* field[183] = resp_set_dhcp_dns */
+  118,   /* field[118] = resp_set_mac_address */
+  135,   /* field[135] = resp_set_wifi_max_tx_power */
+  120,   /* field[120] = resp_set_wifi_mode */
+  123,   /* field[123] = resp_supp_dpp_bootstrap_gen */
+  122,   /* field[122] = resp_supp_dpp_deinit */
+  121,   /* field[121] = resp_supp_dpp_init */
+  124,   /* field[124] = resp_supp_dpp_start_listen */
+  125,   /* field[125] = resp_supp_dpp_stop_listen */
+  164,   /* field[164] = resp_wifi_ap_get_sta_aid */
+  163,   /* field[163] = resp_wifi_ap_get_sta_list */
+  150,   /* field[150] = resp_wifi_clear_ap_list */
+  152,   /* field[152] = resp_wifi_clear_fast_connect */
+  142,   /* field[142] = resp_wifi_connect */
+  153,   /* field[153] = resp_wifi_deauth_sta */
+  139,   /* field[139] = resp_wifi_deinit */
+  143,   /* field[143] = resp_wifi_disconnect */
+  178,   /* field[178] = resp_wifi_get_band */
+  180,   /* field[180] = resp_wifi_get_bandmode */
+  158,   /* field[158] = resp_wifi_get_bandwidth */
+  176,   /* field[176] = resp_wifi_get_bandwidths */
+  160,   /* field[160] = resp_wifi_get_channel */
+  145,   /* field[145] = resp_wifi_get_config */
+  162,   /* field[162] = resp_wifi_get_country */
+  169,   /* field[169] = resp_wifi_get_country_code */
+  167,   /* field[167] = resp_wifi_get_inactive_time */
+  156,   /* field[156] = resp_wifi_get_protocol */
+  174,   /* field[174] = resp_wifi_get_protocols */
+  131,   /* field[131] = resp_wifi_get_ps */
+  138,   /* field[138] = resp_wifi_init */
+  151,   /* field[151] = resp_wifi_restore */
+  148,   /* field[148] = resp_wifi_scan_get_ap_num */
+  182,   /* field[182] = resp_wifi_scan_get_ap_record */
+  149,   /* field[149] = resp_wifi_scan_get_ap_records */
+  129,   /* field[129] = resp_wifi_scan_params */
+  146,   /* field[146] = resp_wifi_scan_start */
+  147,   /* field[147] = resp_wifi_scan_stop */
+  177,   /* field[177] = resp_wifi_set_band */
+  179,   /* field[179] = resp_wifi_set_bandmode */
+  157,   /* field[157] = resp_wifi_set_bandwidth */
+  175,   /* field[175] = resp_wifi_set_bandwidths */
+  159,   /* field[159] = resp_wifi_set_channel */
+  144,   /* field[144] = resp_wifi_set_config */
+  161,   /* field[161] = resp_wifi_set_country */
+  168,   /* field[168] = resp_wifi_set_country_code */
+  166,   /* field[166] = resp_wifi_set_inactive_time */
+  212,   /* field[212] = resp_wifi_set_okc_support */
+  155,   /* field[155] = resp_wifi_set_protocol */
+  173,   /* field[173] = resp_wifi_set_protocols */
+  130,   /* field[130] = resp_wifi_set_ps */
+  165,   /* field[165] = resp_wifi_set_storage */
+  193,   /* field[193] = resp_wifi_sta_enterprise_disable */
+  192,   /* field[192] = resp_wifi_sta_enterprise_enable */
+  170,   /* field[170] = resp_wifi_sta_get_aid */
+  154,   /* field[154] = resp_wifi_sta_get_ap_info */
+  171,   /* field[171] = resp_wifi_sta_get_negotiated_phymode */
+  172,   /* field[172] = resp_wifi_sta_get_rssi */
+  189,   /* field[189] = resp_wifi_sta_itwt_get_flow_id_status */
+  190,   /* field[190] = resp_wifi_sta_itwt_send_probe_req */
+  191,   /* field[191] = resp_wifi_sta_itwt_set_target_wake_time_offset */
+  186,   /* field[186] = resp_wifi_sta_itwt_setup */
+  188,   /* field[188] = resp_wifi_sta_itwt_suspend */
+  187,   /* field[187] = resp_wifi_sta_itwt_teardown */
+  185,   /* field[185] = resp_wifi_sta_twt_config */
+  140,   /* field[140] = resp_wifi_start */
+  141,   /* field[141] = resp_wifi_stop */
   2,   /* field[2] = uid */
 };
 static const ProtobufCIntRange rpc__number_ranges[16 + 1] =
@@ -31860,15 +32558,15 @@ static const ProtobufCIntRange rpc__number_ranges[16 + 1] =
   { 334, 54 },
   { 338, 56 },
   { 341, 58 },
-  { 513, 114 },
-  { 553, 152 },
-  { 567, 160 },
-  { 581, 163 },
-  { 590, 165 },
-  { 594, 167 },
-  { 597, 169 },
-  { 769, 225 },
-  { 0, 246 }
+  { 513, 117 },
+  { 553, 155 },
+  { 567, 163 },
+  { 581, 166 },
+  { 590, 168 },
+  { 594, 170 },
+  { 597, 172 },
+  { 769, 231 },
+  { 0, 252 }
 };
 const ProtobufCMessageDescriptor rpc__descriptor =
 {
@@ -31878,7 +32576,7 @@ const ProtobufCMessageDescriptor rpc__descriptor =
   "Rpc",
   "",
   sizeof(Rpc),
-  246,
+  252,
   rpc__field_descriptors,
   rpc__field_indices_by_name,
   16,  rpc__number_ranges,
@@ -32195,7 +32893,7 @@ const ProtobufCEnumDescriptor rpc_feature_option__descriptor =
   rpc_feature_option__value_ranges,
   NULL,NULL,NULL,NULL   /* reserved[1234] */
 };
-static const ProtobufCEnumValue rpc_id__enum_values_by_number[304] =
+static const ProtobufCEnumValue rpc_id__enum_values_by_number[310] =
 {
   { "MsgId_Invalid", "RPC_ID__MsgId_Invalid", 0 },
   { "Req_Base", "RPC_ID__Req_Base", 256 },
@@ -32337,7 +33035,10 @@ static const ProtobufCEnumValue rpc_id__enum_values_by_number[304] =
   { "Req_GpioInputEnable", "RPC_ID__Req_GpioInputEnable", 394 },
   { "Req_GpioSetPullMode", "RPC_ID__Req_GpioSetPullMode", 395 },
   { "Req_ExtCoex", "RPC_ID__Req_ExtCoex", 396 },
-  { "Req_Max", "RPC_ID__Req_Max", 397 },
+  { "Req_AdcConfig", "RPC_ID__Req_AdcConfig", 397 },
+  { "Req_AdcRead", "RPC_ID__Req_AdcRead", 398 },
+  { "Req_AdcDeinit", "RPC_ID__Req_AdcDeinit", 399 },
+  { "Req_Max", "RPC_ID__Req_Max", 400 },
   { "Resp_Base", "RPC_ID__Resp_Base", 512 },
   { "Resp_GetMACAddress", "RPC_ID__Resp_GetMACAddress", 513 },
   { "Resp_SetMacAddress", "RPC_ID__Resp_SetMacAddress", 514 },
@@ -32477,7 +33178,10 @@ static const ProtobufCEnumValue rpc_id__enum_values_by_number[304] =
   { "Resp_GpioInputEnable", "RPC_ID__Resp_GpioInputEnable", 650 },
   { "Resp_GpioSetPullMode", "RPC_ID__Resp_GpioSetPullMode", 651 },
   { "Resp_ExtCoex", "RPC_ID__Resp_ExtCoex", 652 },
-  { "Resp_Max", "RPC_ID__Resp_Max", 653 },
+  { "Resp_AdcConfig", "RPC_ID__Resp_AdcConfig", 653 },
+  { "Resp_AdcRead", "RPC_ID__Resp_AdcRead", 654 },
+  { "Resp_AdcDeinit", "RPC_ID__Resp_AdcDeinit", 655 },
+  { "Resp_Max", "RPC_ID__Resp_Max", 656 },
   { "Event_Base", "RPC_ID__Event_Base", 768 },
   { "Event_ESPInit", "RPC_ID__Event_ESPInit", 769 },
   { "Event_Heartbeat", "RPC_ID__Event_Heartbeat", 770 },
@@ -32503,34 +33207,37 @@ static const ProtobufCEnumValue rpc_id__enum_values_by_number[304] =
   { "Event_Max", "RPC_ID__Event_Max", 790 },
 };
 static const ProtobufCIntRange rpc_id__value_ranges[] = {
-{0, 0},{256, 1},{297, 40},{512, 141},{553, 180},{768, 281},{0, 304}
+{0, 0},{256, 1},{297, 40},{512, 144},{553, 183},{768, 287},{0, 310}
 };
-static const ProtobufCEnumValueIndex rpc_id__enum_values_by_name[304] =
+static const ProtobufCEnumValueIndex rpc_id__enum_values_by_name[310] =
 {
-  { "Event_AP_StaConnected", 284 },
-  { "Event_AP_StaDisconnected", 285 },
-  { "Event_Base", 281 },
-  { "Event_CustomRpc", 301 },
-  { "Event_DhcpDnsStatus", 290 },
-  { "Event_ESPInit", 282 },
-  { "Event_Heartbeat", 283 },
-  { "Event_Max", 303 },
-  { "Event_MemMonitor", 302 },
-  { "Event_StaConnected", 288 },
-  { "Event_StaDisconnected", 289 },
-  { "Event_StaItwtProbe", 294 },
-  { "Event_StaItwtSetup", 291 },
-  { "Event_StaItwtSuspend", 293 },
-  { "Event_StaItwtTeardown", 292 },
-  { "Event_StaScanDone", 287 },
-  { "Event_SuppDppCfgRecvd", 296 },
-  { "Event_SuppDppFail", 297 },
-  { "Event_SuppDppUriReady", 295 },
-  { "Event_WifiDppCfgRecvd", 299 },
-  { "Event_WifiDppFail", 300 },
-  { "Event_WifiDppUriReady", 298 },
-  { "Event_WifiEventNoArgs", 286 },
+  { "Event_AP_StaConnected", 290 },
+  { "Event_AP_StaDisconnected", 291 },
+  { "Event_Base", 287 },
+  { "Event_CustomRpc", 307 },
+  { "Event_DhcpDnsStatus", 296 },
+  { "Event_ESPInit", 288 },
+  { "Event_Heartbeat", 289 },
+  { "Event_Max", 309 },
+  { "Event_MemMonitor", 308 },
+  { "Event_StaConnected", 294 },
+  { "Event_StaDisconnected", 295 },
+  { "Event_StaItwtProbe", 300 },
+  { "Event_StaItwtSetup", 297 },
+  { "Event_StaItwtSuspend", 299 },
+  { "Event_StaItwtTeardown", 298 },
+  { "Event_StaScanDone", 293 },
+  { "Event_SuppDppCfgRecvd", 302 },
+  { "Event_SuppDppFail", 303 },
+  { "Event_SuppDppUriReady", 301 },
+  { "Event_WifiDppCfgRecvd", 305 },
+  { "Event_WifiDppFail", 306 },
+  { "Event_WifiDppUriReady", 304 },
+  { "Event_WifiEventNoArgs", 292 },
   { "MsgId_Invalid", 0 },
+  { "Req_AdcConfig", 140 },
+  { "Req_AdcDeinit", 142 },
+  { "Req_AdcRead", 141 },
   { "Req_AppGetDesc", 12 },
   { "Req_Base", 1 },
   { "Req_ConfigHeartbeat", 22 },
@@ -32571,7 +33278,7 @@ static const ProtobufCEnumValueIndex rpc_id__enum_values_by_name[304] =
   { "Req_GpioSetPullMode", 138 },
   { "Req_IfaceMacAddrLenGet", 129 },
   { "Req_IfaceMacAddrSetGet", 128 },
-  { "Req_Max", 140 },
+  { "Req_Max", 143 },
   { "Req_MemMonitor", 13 },
   { "Req_OTAActivate", 11 },
   { "Req_OTABegin", 17 },
@@ -32671,146 +33378,149 @@ static const ProtobufCEnumValueIndex rpc_id__enum_values_by_name[304] =
   { "Req_WifiStart", 25 },
   { "Req_WifiStatisDump", 70 },
   { "Req_WifiStop", 26 },
-  { "Resp_AppGetDesc", 152 },
-  { "Resp_Base", 141 },
-  { "Resp_ConfigHeartbeat", 162 },
-  { "Resp_CustomRpc", 271 },
-  { "Resp_EapClearCaCert", 255 },
-  { "Resp_EapClearCertificateAndKey", 257 },
-  { "Resp_EapClearIdentity", 247 },
-  { "Resp_EapClearNewPassword", 253 },
-  { "Resp_EapClearPassword", 251 },
-  { "Resp_EapClearUsername", 249 },
-  { "Resp_EapGetDisableTimeCheck", 258 },
-  { "Resp_EapSetCaCert", 254 },
-  { "Resp_EapSetCertificateAndKey", 256 },
-  { "Resp_EapSetDisableTimeCheck", 266 },
-  { "Resp_EapSetDomainName", 265 },
-  { "Resp_EapSetEapMethods", 267 },
-  { "Resp_EapSetFastParams", 262 },
-  { "Resp_EapSetIdentity", 246 },
-  { "Resp_EapSetNewPassword", 252 },
-  { "Resp_EapSetPacFile", 261 },
-  { "Resp_EapSetPassword", 250 },
-  { "Resp_EapSetSuitebCertification", 260 },
-  { "Resp_EapSetTtlsPhase2Method", 259 },
-  { "Resp_EapSetUsername", 248 },
-  { "Resp_EapUseDefaultCertBundle", 263 },
-  { "Resp_ExtCoex", 279 },
-  { "Resp_FeatureControl", 270 },
-  { "Resp_GetCoprocessorFwVersion", 233 },
-  { "Resp_GetDhcpDnsStatus", 236 },
-  { "Resp_GetMACAddress", 142 },
-  { "Resp_GetWifiMode", 144 },
-  { "Resp_GpioConfig", 272 },
-  { "Resp_GpioGetLevel", 275 },
-  { "Resp_GpioInputEnable", 277 },
-  { "Resp_GpioResetPin", 273 },
-  { "Resp_GpioSetDirection", 276 },
-  { "Resp_GpioSetLevel", 274 },
-  { "Resp_GpioSetPullMode", 278 },
-  { "Resp_IfaceMacAddrLenGet", 269 },
-  { "Resp_IfaceMacAddrSetGet", 268 },
-  { "Resp_Max", 280 },
-  { "Resp_MemMonitor", 153 },
-  { "Resp_OTAActivate", 151 },
-  { "Resp_OTABegin", 157 },
-  { "Resp_OTAEnd", 159 },
-  { "Resp_OTAWrite", 158 },
-  { "Resp_SetDhcpDnsStatus", 235 },
-  { "Resp_SetMacAddress", 143 },
-  { "Resp_SetWifiMode", 145 },
-  { "Resp_SuppDppBootstrapGen", 148 },
-  { "Resp_SuppDppDeinit", 147 },
-  { "Resp_SuppDppInit", 146 },
-  { "Resp_SuppDppStartListen", 149 },
-  { "Resp_SuppDppStopListen", 150 },
-  { "Resp_Wifi80211Tx", 200 },
-  { "Resp_WifiApGetStaAid", 195 },
-  { "Resp_WifiApGetStaList", 194 },
-  { "Resp_WifiClearApList", 175 },
-  { "Resp_WifiClearFastConnect", 177 },
-  { "Resp_WifiConfig11bRate", 215 },
-  { "Resp_WifiConfig80211TxRate", 219 },
-  { "Resp_WifiConnect", 167 },
-  { "Resp_WifiConnectionlessModuleSetWakeInterval", 216 },
-  { "Resp_WifiDeauthSta", 178 },
-  { "Resp_WifiDeinit", 164 },
-  { "Resp_WifiDisablePmfConfig", 220 },
-  { "Resp_WifiDisconnect", 168 },
-  { "Resp_WifiFtmEndSession", 213 },
-  { "Resp_WifiFtmInitiateSession", 212 },
-  { "Resp_WifiFtmRespSetOffset", 214 },
-  { "Resp_WifiGetAnt", 206 },
-  { "Resp_WifiGetAntGpio", 204 },
-  { "Resp_WifiGetBand", 230 },
-  { "Resp_WifiGetBandMode", 232 },
-  { "Resp_WifiGetBandwidth", 183 },
-  { "Resp_WifiGetBandwidths", 228 },
-  { "Resp_WifiGetChannel", 185 },
-  { "Resp_WifiGetConfig", 170 },
-  { "Resp_WifiGetCountry", 187 },
-  { "Resp_WifiGetCountryCode", 218 },
-  { "Resp_WifiGetEventMask", 199 },
-  { "Resp_WifiGetInactiveTime", 209 },
-  { "Resp_WifiGetMaxTxPower", 161 },
-  { "Resp_WifiGetPromiscuous", 189 },
-  { "Resp_WifiGetPromiscuousCtrlFilter", 193 },
-  { "Resp_WifiGetPromiscuousFilter", 191 },
-  { "Resp_WifiGetProtocol", 181 },
-  { "Resp_WifiGetProtocols", 226 },
-  { "Resp_WifiGetPs", 156 },
-  { "Resp_WifiGetTsfTime", 207 },
-  { "Resp_WifiInit", 163 },
-  { "Resp_WifiRestore", 176 },
-  { "Resp_WifiScanGetApNum", 173 },
-  { "Resp_WifiScanGetApRecord", 234 },
-  { "Resp_WifiScanGetApRecords", 174 },
-  { "Resp_WifiScanParams", 154 },
-  { "Resp_WifiScanStart", 171 },
-  { "Resp_WifiScanStop", 172 },
-  { "Resp_WifiSetAnt", 205 },
-  { "Resp_WifiSetAntGpio", 203 },
-  { "Resp_WifiSetBand", 229 },
-  { "Resp_WifiSetBandMode", 231 },
-  { "Resp_WifiSetBandwidth", 182 },
-  { "Resp_WifiSetBandwidths", 227 },
-  { "Resp_WifiSetChannel", 184 },
-  { "Resp_WifiSetConfig", 169 },
-  { "Resp_WifiSetCountry", 186 },
-  { "Resp_WifiSetCountryCode", 217 },
-  { "Resp_WifiSetCsi", 202 },
-  { "Resp_WifiSetCsiConfig", 201 },
-  { "Resp_WifiSetDynamicCs", 223 },
-  { "Resp_WifiSetEventMask", 198 },
-  { "Resp_WifiSetInactiveTime", 208 },
-  { "Resp_WifiSetMaxTxPower", 160 },
-  { "Resp_WifiSetOkcSupport", 264 },
-  { "Resp_WifiSetPromiscuous", 188 },
-  { "Resp_WifiSetPromiscuousCtrlFilter", 192 },
-  { "Resp_WifiSetPromiscuousFilter", 190 },
-  { "Resp_WifiSetProtocol", 180 },
-  { "Resp_WifiSetProtocols", 225 },
-  { "Resp_WifiSetPs", 155 },
-  { "Resp_WifiSetRssiThreshold", 211 },
-  { "Resp_WifiSetStorage", 196 },
-  { "Resp_WifiSetVendorIe", 197 },
-  { "Resp_WifiStaEnterpriseDisable", 245 },
-  { "Resp_WifiStaEnterpriseEnable", 244 },
-  { "Resp_WifiStaGetAid", 221 },
-  { "Resp_WifiStaGetApInfo", 179 },
-  { "Resp_WifiStaGetNegotiatedPhymode", 222 },
-  { "Resp_WifiStaGetRssi", 224 },
-  { "Resp_WifiStaItwtGetFlowIdStatus", 241 },
-  { "Resp_WifiStaItwtSendProbeReq", 242 },
-  { "Resp_WifiStaItwtSetTargetWakeTimeOffset", 243 },
-  { "Resp_WifiStaItwtSetup", 238 },
-  { "Resp_WifiStaItwtSuspend", 240 },
-  { "Resp_WifiStaItwtTeardown", 239 },
-  { "Resp_WifiStaTwtConfig", 237 },
-  { "Resp_WifiStart", 165 },
-  { "Resp_WifiStatisDump", 210 },
-  { "Resp_WifiStop", 166 },
+  { "Resp_AdcConfig", 283 },
+  { "Resp_AdcDeinit", 285 },
+  { "Resp_AdcRead", 284 },
+  { "Resp_AppGetDesc", 155 },
+  { "Resp_Base", 144 },
+  { "Resp_ConfigHeartbeat", 165 },
+  { "Resp_CustomRpc", 274 },
+  { "Resp_EapClearCaCert", 258 },
+  { "Resp_EapClearCertificateAndKey", 260 },
+  { "Resp_EapClearIdentity", 250 },
+  { "Resp_EapClearNewPassword", 256 },
+  { "Resp_EapClearPassword", 254 },
+  { "Resp_EapClearUsername", 252 },
+  { "Resp_EapGetDisableTimeCheck", 261 },
+  { "Resp_EapSetCaCert", 257 },
+  { "Resp_EapSetCertificateAndKey", 259 },
+  { "Resp_EapSetDisableTimeCheck", 269 },
+  { "Resp_EapSetDomainName", 268 },
+  { "Resp_EapSetEapMethods", 270 },
+  { "Resp_EapSetFastParams", 265 },
+  { "Resp_EapSetIdentity", 249 },
+  { "Resp_EapSetNewPassword", 255 },
+  { "Resp_EapSetPacFile", 264 },
+  { "Resp_EapSetPassword", 253 },
+  { "Resp_EapSetSuitebCertification", 263 },
+  { "Resp_EapSetTtlsPhase2Method", 262 },
+  { "Resp_EapSetUsername", 251 },
+  { "Resp_EapUseDefaultCertBundle", 266 },
+  { "Resp_ExtCoex", 282 },
+  { "Resp_FeatureControl", 273 },
+  { "Resp_GetCoprocessorFwVersion", 236 },
+  { "Resp_GetDhcpDnsStatus", 239 },
+  { "Resp_GetMACAddress", 145 },
+  { "Resp_GetWifiMode", 147 },
+  { "Resp_GpioConfig", 275 },
+  { "Resp_GpioGetLevel", 278 },
+  { "Resp_GpioInputEnable", 280 },
+  { "Resp_GpioResetPin", 276 },
+  { "Resp_GpioSetDirection", 279 },
+  { "Resp_GpioSetLevel", 277 },
+  { "Resp_GpioSetPullMode", 281 },
+  { "Resp_IfaceMacAddrLenGet", 272 },
+  { "Resp_IfaceMacAddrSetGet", 271 },
+  { "Resp_Max", 286 },
+  { "Resp_MemMonitor", 156 },
+  { "Resp_OTAActivate", 154 },
+  { "Resp_OTABegin", 160 },
+  { "Resp_OTAEnd", 162 },
+  { "Resp_OTAWrite", 161 },
+  { "Resp_SetDhcpDnsStatus", 238 },
+  { "Resp_SetMacAddress", 146 },
+  { "Resp_SetWifiMode", 148 },
+  { "Resp_SuppDppBootstrapGen", 151 },
+  { "Resp_SuppDppDeinit", 150 },
+  { "Resp_SuppDppInit", 149 },
+  { "Resp_SuppDppStartListen", 152 },
+  { "Resp_SuppDppStopListen", 153 },
+  { "Resp_Wifi80211Tx", 203 },
+  { "Resp_WifiApGetStaAid", 198 },
+  { "Resp_WifiApGetStaList", 197 },
+  { "Resp_WifiClearApList", 178 },
+  { "Resp_WifiClearFastConnect", 180 },
+  { "Resp_WifiConfig11bRate", 218 },
+  { "Resp_WifiConfig80211TxRate", 222 },
+  { "Resp_WifiConnect", 170 },
+  { "Resp_WifiConnectionlessModuleSetWakeInterval", 219 },
+  { "Resp_WifiDeauthSta", 181 },
+  { "Resp_WifiDeinit", 167 },
+  { "Resp_WifiDisablePmfConfig", 223 },
+  { "Resp_WifiDisconnect", 171 },
+  { "Resp_WifiFtmEndSession", 216 },
+  { "Resp_WifiFtmInitiateSession", 215 },
+  { "Resp_WifiFtmRespSetOffset", 217 },
+  { "Resp_WifiGetAnt", 209 },
+  { "Resp_WifiGetAntGpio", 207 },
+  { "Resp_WifiGetBand", 233 },
+  { "Resp_WifiGetBandMode", 235 },
+  { "Resp_WifiGetBandwidth", 186 },
+  { "Resp_WifiGetBandwidths", 231 },
+  { "Resp_WifiGetChannel", 188 },
+  { "Resp_WifiGetConfig", 173 },
+  { "Resp_WifiGetCountry", 190 },
+  { "Resp_WifiGetCountryCode", 221 },
+  { "Resp_WifiGetEventMask", 202 },
+  { "Resp_WifiGetInactiveTime", 212 },
+  { "Resp_WifiGetMaxTxPower", 164 },
+  { "Resp_WifiGetPromiscuous", 192 },
+  { "Resp_WifiGetPromiscuousCtrlFilter", 196 },
+  { "Resp_WifiGetPromiscuousFilter", 194 },
+  { "Resp_WifiGetProtocol", 184 },
+  { "Resp_WifiGetProtocols", 229 },
+  { "Resp_WifiGetPs", 159 },
+  { "Resp_WifiGetTsfTime", 210 },
+  { "Resp_WifiInit", 166 },
+  { "Resp_WifiRestore", 179 },
+  { "Resp_WifiScanGetApNum", 176 },
+  { "Resp_WifiScanGetApRecord", 237 },
+  { "Resp_WifiScanGetApRecords", 177 },
+  { "Resp_WifiScanParams", 157 },
+  { "Resp_WifiScanStart", 174 },
+  { "Resp_WifiScanStop", 175 },
+  { "Resp_WifiSetAnt", 208 },
+  { "Resp_WifiSetAntGpio", 206 },
+  { "Resp_WifiSetBand", 232 },
+  { "Resp_WifiSetBandMode", 234 },
+  { "Resp_WifiSetBandwidth", 185 },
+  { "Resp_WifiSetBandwidths", 230 },
+  { "Resp_WifiSetChannel", 187 },
+  { "Resp_WifiSetConfig", 172 },
+  { "Resp_WifiSetCountry", 189 },
+  { "Resp_WifiSetCountryCode", 220 },
+  { "Resp_WifiSetCsi", 205 },
+  { "Resp_WifiSetCsiConfig", 204 },
+  { "Resp_WifiSetDynamicCs", 226 },
+  { "Resp_WifiSetEventMask", 201 },
+  { "Resp_WifiSetInactiveTime", 211 },
+  { "Resp_WifiSetMaxTxPower", 163 },
+  { "Resp_WifiSetOkcSupport", 267 },
+  { "Resp_WifiSetPromiscuous", 191 },
+  { "Resp_WifiSetPromiscuousCtrlFilter", 195 },
+  { "Resp_WifiSetPromiscuousFilter", 193 },
+  { "Resp_WifiSetProtocol", 183 },
+  { "Resp_WifiSetProtocols", 228 },
+  { "Resp_WifiSetPs", 158 },
+  { "Resp_WifiSetRssiThreshold", 214 },
+  { "Resp_WifiSetStorage", 199 },
+  { "Resp_WifiSetVendorIe", 200 },
+  { "Resp_WifiStaEnterpriseDisable", 248 },
+  { "Resp_WifiStaEnterpriseEnable", 247 },
+  { "Resp_WifiStaGetAid", 224 },
+  { "Resp_WifiStaGetApInfo", 182 },
+  { "Resp_WifiStaGetNegotiatedPhymode", 225 },
+  { "Resp_WifiStaGetRssi", 227 },
+  { "Resp_WifiStaItwtGetFlowIdStatus", 244 },
+  { "Resp_WifiStaItwtSendProbeReq", 245 },
+  { "Resp_WifiStaItwtSetTargetWakeTimeOffset", 246 },
+  { "Resp_WifiStaItwtSetup", 241 },
+  { "Resp_WifiStaItwtSuspend", 243 },
+  { "Resp_WifiStaItwtTeardown", 242 },
+  { "Resp_WifiStaTwtConfig", 240 },
+  { "Resp_WifiStart", 168 },
+  { "Resp_WifiStatisDump", 213 },
+  { "Resp_WifiStop", 169 },
 };
 const ProtobufCEnumDescriptor rpc_id__descriptor =
 {
@@ -32819,9 +33529,9 @@ const ProtobufCEnumDescriptor rpc_id__descriptor =
   "RpcId",
   "RpcId",
   "",
-  304,
+  310,
   rpc_id__enum_values_by_number,
-  304,
+  310,
   rpc_id__enum_values_by_name,
   6,
   rpc_id__value_ranges,
@@ -32951,5 +33661,37 @@ const ProtobufCEnumDescriptor rpc__ext_coex_cmd__descriptor =
   rpc__ext_coex_cmd__enum_values_by_name,
   1,
   rpc__ext_coex_cmd__value_ranges,
+  NULL,NULL,NULL,NULL   /* reserved[1234] */
+};
+static const ProtobufCEnumValue rpc__adc_atten__enum_values_by_number[4] =
+{
+  { "ADC_ATTEN_DB_0", "RPC__ADC_ATTEN__ADC_ATTEN_DB_0", 0 },
+  { "ADC_ATTEN_DB_2_5", "RPC__ADC_ATTEN__ADC_ATTEN_DB_2_5", 1 },
+  { "ADC_ATTEN_DB_6", "RPC__ADC_ATTEN__ADC_ATTEN_DB_6", 2 },
+  { "ADC_ATTEN_DB_12", "RPC__ADC_ATTEN__ADC_ATTEN_DB_12", 3 },
+};
+static const ProtobufCIntRange rpc__adc_atten__value_ranges[] = {
+{0, 0},{0, 4}
+};
+static const ProtobufCEnumValueIndex rpc__adc_atten__enum_values_by_name[4] =
+{
+  { "ADC_ATTEN_DB_0", 0 },
+  { "ADC_ATTEN_DB_12", 3 },
+  { "ADC_ATTEN_DB_2_5", 1 },
+  { "ADC_ATTEN_DB_6", 2 },
+};
+const ProtobufCEnumDescriptor rpc__adc_atten__descriptor =
+{
+  PROTOBUF_C__ENUM_DESCRIPTOR_MAGIC,
+  "Rpc_AdcAtten",
+  "Rpc_AdcAtten",
+  "RpcAdcAtten",
+  "",
+  4,
+  rpc__adc_atten__enum_values_by_number,
+  4,
+  rpc__adc_atten__enum_values_by_name,
+  1,
+  rpc__adc_atten__value_ranges,
   NULL,NULL,NULL,NULL   /* reserved[1234] */
 };

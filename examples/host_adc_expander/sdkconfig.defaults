@@ -1,0 +1,4 @@
+# ESP-Hosted ADC Expander Example Configuration
+
+# Enable ADC expander support
+CONFIG_ESP_HOSTED_ENABLE_ADC_EXPANDER=y

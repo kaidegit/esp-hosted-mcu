@@ -750,6 +750,11 @@ int rpc_rsp_callback(ctrl_cmd_t * app_resp)
 	case RPC_ID__Resp_GpioInputEnable:
 	case RPC_ID__Resp_GpioSetPullMode:
 #endif
+#if H_ADC_EXPANDER_SUPPORT
+	case RPC_ID__Resp_AdcConfig:
+	case RPC_ID__Resp_AdcRead:
+	case RPC_ID__Resp_AdcDeinit:
+#endif
 #if H_EXT_COEX_SUPPORT
 	case RPC_ID__Resp_ExtCoex:
 #endif
@@ -2771,6 +2776,53 @@ esp_err_t esp_hosted_cp_gpio_set_pull_mode(uint32_t gpio_num, uint32_t pull_mode
 	req->u.gpio_set_pull_mode.pull_mode = pull_mode;
 
 	resp = rpc_slaveif_gpio_set_pull_mode(req);
+	return rpc_rsp_callback(resp);
+}
+#endif
+
+#if H_ADC_EXPANDER_SUPPORT
+esp_err_t esp_hosted_cp_adc_config(const esp_hosted_cp_adc_config_t *config)
+{
+	if (!config)
+		return ESP_ERR_INVALID_ARG;
+
+	ctrl_cmd_t *req = RPC_DEFAULT_REQ();
+	ctrl_cmd_t *resp = NULL;
+
+	req->u.adc_config.gpio_num = config->gpio_num;
+	req->u.adc_config.atten = config->atten;
+	req->u.adc_config.bitwidth = config->bitwidth;
+
+	resp = rpc_slaveif_adc_config(req);
+	return rpc_rsp_callback(resp);
+}
+
+esp_err_t esp_hosted_cp_adc_read(uint32_t gpio_num, int *voltage_mv)
+{
+	if (!voltage_mv)
+		return ESP_ERR_INVALID_ARG;
+
+	ctrl_cmd_t *req = RPC_DEFAULT_REQ();
+	ctrl_cmd_t *resp = NULL;
+
+	req->u.adc_gpio_num = gpio_num;
+	resp = rpc_slaveif_adc_read(req);
+
+	if (resp && resp->resp_event_status == SUCCESS) {
+		*voltage_mv = resp->u.adc_voltage_mv;
+	}
+
+	return rpc_rsp_callback(resp);
+}
+
+esp_err_t esp_hosted_cp_adc_deinit(uint32_t gpio_num)
+{
+	ctrl_cmd_t *req = RPC_DEFAULT_REQ();
+	ctrl_cmd_t *resp = NULL;
+
+	req->u.adc_gpio_num = gpio_num;
+	resp = rpc_slaveif_adc_deinit(req);
+
 	return rpc_rsp_callback(resp);
 }
 #endif

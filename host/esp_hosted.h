@@ -18,6 +18,7 @@ extern "C" {
 #include "esp_hosted_ota.h"
 #include "esp_hosted_event.h"
 #include "esp_hosted_cp_gpio.h"
+#include "esp_hosted_cp_adc.h"
 #include "esp_hosted_cp_ext_coex.h"
 
 typedef struct esp_hosted_transport_config esp_hosted_config_t;
@@ -47,13 +48,16 @@ int esp_hosted_get_cp_info(uint32_t *cp_chip_id, char *cp_target_name, size_t cp
  * 5. GPIO Expander API
  *    File : host/api/include/esp_hosted_cp_gpio.h
  *
- * 6. External Coexistence API
+ * 6. ADC Expander API
+ *    File : host/api/include/esp_hosted_cp_adc.h
+ *
+ * 7. External Coexistence API
  *    File : host/api/include/esp_hosted_cp_ext_coex.h
  *
- * 7. Host Power Save API
+ * 8. Host Power Save API
  *    File : host/api/include/esp_hosted_power_save.h
  *
- * 8. OpenThread RCP API
+ * 9. OpenThread RCP API
  *    File : host/api/include/esp_hosted_openthread.h
  *
  */

@@ -1457,6 +1457,14 @@ endif
 			GPIOs on the SLAVE. Leave disabled unless you really need it.
 			Access to GPIOs used by the transport (SPI/SDIO/SPI-HD/UART) are always blocked.
 
+	config ESP_HOSTED_ENABLE_ADC_EXPANDER
+		bool "Enable ADC Expander support (host can read slave ADC GPIOs)"
+		default n
+		help
+			Enable RPC methods that allow the HOST MCU to configure ADC-capable
+			GPIOs on the SLAVE and read calibrated voltage in millivolts.
+			Access to GPIOs used by the transport (SPI/SDIO/SPI-HD/UART) is always blocked.
+
 	config ESP_HOSTED_CP_EXT_COEX
 		bool "External Coexistence support (Host controls slave external co-ex)"
 		select ESP_COEX_EXTERNAL_COEXIST_ENABLE if ((!BT_CONTROLLER_ENABLED && !IDF_TARGET_ESP32) || SOC_EXTERNAL_COEX_ADVANCE) && ESP_COEX_ENABLED

@@ -699,6 +699,12 @@ bool esp_hosted_is_config_valid(void);
   #define H_GPIO_EXPANDER_SUPPORT 0
 #endif
 
+#if CONFIG_ESP_HOSTED_ENABLE_ADC_EXPANDER
+  #define H_ADC_EXPANDER_SUPPORT 1
+#else
+  #define H_ADC_EXPANDER_SUPPORT 0
+#endif
+
 #if CONFIG_ESP_HOSTED_CP_EXT_COEX
   #define H_EXT_COEX_SUPPORT 1
 #else

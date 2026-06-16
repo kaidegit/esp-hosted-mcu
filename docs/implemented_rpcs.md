@@ -119,6 +119,9 @@ The RPC IDs listed here are for requests and events. Each request will have a co
 | 109 |    268 | MemMonitor                         |            2.11.7 |
 | 110 |    269 | WifiScanParams                     |            2.12.0 |
 | 111 |    396 | ExtCoex                            |            2.12.1 |
+| 112 |    397 | AdcConfig                          |            2.13.0 |
+| 113 |    398 | AdcRead                            |            2.13.0 |
+| 114 |    399 | AdcDeinit                          |            2.13.0 |
 
 ## List of RPC Events
 
@@ -145,5 +148,4 @@ The RPC IDs listed here are for requests and events. Each request will have a co
 |  19 |    787 | WifiDppFail        |            2.4.3 |
 |  20 |    788 | CustomRpc          |            2.8.1 |
 |  21 |    789 | MemMonitor         |           2.11.7 |
-
 

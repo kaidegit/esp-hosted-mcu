@@ -729,6 +729,26 @@ ctrl_cmd_t * rpc_slaveif_gpio_set_pull_mode(ctrl_cmd_t *req)
 }
 #endif
 
+#if H_ADC_EXPANDER_SUPPORT
+ctrl_cmd_t * rpc_slaveif_adc_config(ctrl_cmd_t *req)
+{
+	RPC_SEND_REQ(RPC_ID__Req_AdcConfig);
+	RPC_DECODE_RSP_IF_NOT_ASYNC();
+}
+
+ctrl_cmd_t * rpc_slaveif_adc_read(ctrl_cmd_t *req)
+{
+	RPC_SEND_REQ(RPC_ID__Req_AdcRead);
+	RPC_DECODE_RSP_IF_NOT_ASYNC();
+}
+
+ctrl_cmd_t * rpc_slaveif_adc_deinit(ctrl_cmd_t *req)
+{
+	RPC_SEND_REQ(RPC_ID__Req_AdcDeinit);
+	RPC_DECODE_RSP_IF_NOT_ASYNC();
+}
+#endif
+
 #if H_EXT_COEX_SUPPORT
 ctrl_cmd_t * rpc_slaveif_ext_coex(ctrl_cmd_t *req)
 {

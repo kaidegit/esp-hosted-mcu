@@ -273,10 +273,13 @@ enum RpcId {
 	Req_GpioSetPullMode               = 395; // 0x18B
 
 	Req_ExtCoex                      = 396; // 0x18C
+	Req_AdcConfig                    = 397; // 0x18D
+	Req_AdcRead                      = 398; // 0x18E
+	Req_AdcDeinit                    = 399; // 0x18F
 
 	/* Add new control path command response before Req_Max
 	 * and update Req_Max */
-	Req_Max = 397; //0x18D
+	Req_Max = 400; //0x190
 
 	/** Response Msgs **/
 	Resp_Base                         = 512;
@@ -455,10 +458,13 @@ enum RpcId {
 	Resp_GpioInputEnable                      = 650;
 	Resp_GpioSetPullMode                      = 651;
 	Resp_ExtCoex                              = 652;
+	Resp_AdcConfig                            = 653;
+	Resp_AdcRead                              = 654;
+	Resp_AdcDeinit                            = 655;
 
 	/* Add new control path command response before Resp_Max
 	 * and update Resp_Max */
-	Resp_Max = 653;
+	Resp_Max = 656;
 
 	/** Event Msgs **/
 	Event_Base = 768;
@@ -1856,6 +1862,41 @@ message Rpc_Resp_ExtCoex {
 	int32 resp = 1;
 }
 
+enum Rpc_AdcAtten {
+	ADC_ATTEN_DB_0 = 0;
+	ADC_ATTEN_DB_2_5 = 1;
+	ADC_ATTEN_DB_6 = 2;
+	ADC_ATTEN_DB_12 = 3;
+}
+
+message Rpc_AdcConfig {
+	uint32 gpio_num = 1;
+	Rpc_AdcAtten atten = 2;
+	uint32 bitwidth = 3;
+}
+
+message Rpc_Req_AdcConfig {
+	Rpc_AdcConfig config = 1;
+}
+message Rpc_Resp_AdcConfig {
+	int32 resp = 1;
+}
+
+message Rpc_Req_AdcRead {
+	uint32 gpio_num = 1;
+}
+message Rpc_Resp_AdcRead {
+	int32 resp = 1;
+	int32 voltage_mv = 2;
+}
+
+message Rpc_Req_AdcDeinit {
+	uint32 gpio_num = 1;
+}
+message Rpc_Resp_AdcDeinit {
+	int32 resp = 1;
+}
+
 message Rpc_Event_DhcpDnsStatus {
 	int32 iface = 1;
 	int32 net_link_up = 2;
@@ -2301,6 +2342,9 @@ message Rpc {
 		Rpc_Req_GpioSetPullMode             req_gpio_set_pull_mode            = 395;
 
 		Rpc_Req_ExtCoex                     req_ext_coex                      = 396;
+		Rpc_Req_AdcConfig                   req_adc_config                    = 397;
+		Rpc_Req_AdcRead                     req_adc_read                      = 398;
+		Rpc_Req_AdcDeinit                   req_adc_deinit                    = 399;
 
 		/** Responses **/
 		Rpc_Resp_GetMacAddress              resp_get_mac_address               = 513;
@@ -2440,6 +2484,9 @@ message Rpc {
 		Rpc_Resp_GpioSetPullMode            resp_gpio_set_pull_mode            = 651;
 
 		Rpc_Resp_ExtCoex                    resp_ext_coex                     = 652;
+		Rpc_Resp_AdcConfig                  resp_adc_config                   = 653;
+		Rpc_Resp_AdcRead                    resp_adc_read                     = 654;
+		Rpc_Resp_AdcDeinit                  resp_adc_deinit                   = 655;
 
 		/** Notifications **/
 		Rpc_Event_ESPInit                   event_esp_init                     = 769;
